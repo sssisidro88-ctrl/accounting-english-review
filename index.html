@@ -1,0 +1,2707 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>会计专业英语 · 复习重点与全真模拟考</title>
+  <style>
+    :root {
+      --bg: #f4f6fa;
+      --surface: #ffffff;
+      --surface-2: #f8fafc;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --text-subtle: #64748b;
+      --primary: #1d4ed8;
+      --primary-hover: #1e40af;
+      --primary-soft: #eff6ff;
+      --navy: #0f2957;
+      --success: #047857;
+      --success-soft: #ecfdf5;
+      --success-border: #a7f3d0;
+      --danger: #b91c1c;
+      --danger-soft: #fef2f2;
+      --danger-border: #fecaca;
+      --warn: #b45309;
+      --warn-soft: #fffbeb;
+      --warn-border: #fde68a;
+      --dr: #1d4ed8;
+      --dr-soft: #eff6ff;
+      --cr: #7c3aed;
+      --cr-soft: #f5f3ff;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-lg: 0 10px 25px rgba(15, 23, 42, 0.08);
+      --radius: 12px;
+      --mono: "JetBrains Mono", "Cascadia Code", "Consolas", ui-monospace, SFMono-Regular, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #131c31;
+      --surface-2: #19243d;
+      --border: #263452;
+      --text: #f1f5f9;
+      --text-muted: #cbd5e1;
+      --text-subtle: #94a3b8;
+      --primary: #60a5fa;
+      --primary-hover: #93c5fd;
+      --primary-soft: rgba(59, 130, 246, 0.16);
+      --navy: #1e3a8a;
+      --success: #34d399;
+      --success-soft: rgba(16, 185, 129, 0.14);
+      --success-border: rgba(52, 211, 153, 0.35);
+      --danger: #f87171;
+      --danger-soft: rgba(239, 68, 68, 0.14);
+      --danger-border: rgba(248, 113, 113, 0.35);
+      --warn: #fbbf24;
+      --warn-soft: rgba(245, 158, 11, 0.14);
+      --warn-border: rgba(251, 191, 36, 0.35);
+      --dr: #60a5fa;
+      --dr-soft: rgba(59, 130, 246, 0.15);
+      --cr: #c084fc;
+      --cr-soft: rgba(168, 85, 247, 0.16);
+      --shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+      --shadow-lg: 0 14px 32px rgba(0, 0, 0, 0.45);
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(8px);
+    }
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--navy), var(--primary));
+      color: #fff;
+      font-weight: 800;
+      font-size: 14px;
+      display: grid;
+      place-items: center;
+      letter-spacing: 0.5px;
+      flex-shrink: 0;
+    }
+    .brand-title {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    .brand-sub {
+      font-size: 12px;
+      color: var(--text-subtle);
+    }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .progress-pill {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .progress-bar-mini {
+      width: 72px;
+      height: 6px;
+      border-radius: 99px;
+      background: var(--border);
+      overflow: hidden;
+    }
+    .progress-bar-mini > span {
+      display: block;
+      height: 100%;
+      width: 0;
+      background: var(--primary);
+      transition: width 0.25s ease;
+    }
+
+    /* Tabs */
+    .nav-tabs {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: flex;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .nav-tabs::-webkit-scrollbar { display: none; }
+    .tab-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 11px 16px;
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
+      white-space: nowrap;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    .tab-btn:hover { color: var(--text); }
+    .tab-btn.active {
+      color: var(--primary);
+      border-bottom-color: var(--primary);
+    }
+
+    /* Buttons */
+    .btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.15s;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn:hover { background: var(--surface-2); border-color: var(--text-subtle); }
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+    [data-theme="dark"] .btn-primary { color: #0b1120; }
+    .btn-primary:hover { background: var(--primary-hover); border-color: var(--primary-hover); }
+    .btn-success {
+      background: var(--success);
+      border-color: var(--success);
+      color: #fff;
+    }
+    [data-theme="dark"] .btn-success { color: #0b1120; }
+    .btn-ghost { border-color: transparent; background: transparent; color: var(--text-muted); }
+    .btn-ghost:hover { background: var(--surface-2); color: var(--text); border-color: transparent; }
+    .btn-sm { padding: 5px 10px; font-size: 12px; border-radius: 6px; }
+
+    /* Container */
+    .main {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+    }
+    .panel { display: none; animation: fadeIn 0.2s ease; }
+    .panel.active { display: block; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Card */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+    }
+    .stat-label { font-size: 12px; color: var(--text-subtle); margin-bottom: 4px; }
+    .stat-val { font-size: 22px; font-weight: 800; font-variant-numeric: tabular-nums; }
+    .stat-hint { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+
+    /* Search & pills */
+    .toolbar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    .search-input {
+      flex: 1;
+      min-width: 220px;
+      padding: 9px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--primary); box-shadow: 0 0 0 3px var(--primary-soft); }
+    .pills {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    .pill {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .pill:hover { border-color: var(--primary); color: var(--primary); }
+    .pill.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+    [data-theme="dark"] .pill.active { color: #0b1120; }
+
+    /* Accordion chapters */
+    .chapter-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      margin-bottom: 14px;
+      overflow: hidden;
+    }
+    .chapter-card.mastered { border-left: 4px solid var(--success); }
+    .chapter-head {
+      padding: 15px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+      user-select: none;
+      background: var(--surface);
+      transition: background 0.15s;
+    }
+    .chapter-head:hover { background: var(--surface-2); }
+    .chapter-meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+    .ch-num {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 4px 8px;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+    .ch-title { font-weight: 700; font-size: 15px; }
+    .ch-sub { font-size: 12px; color: var(--text-subtle); }
+    .chapter-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .chevron {
+      font-size: 12px;
+      color: var(--text-subtle);
+      transition: transform 0.2s;
+    }
+    .chapter-card.open .chevron { transform: rotate(180deg); }
+    .chapter-body {
+      display: none;
+      padding: 4px 18px 20px;
+      border-top: 1px solid var(--border);
+    }
+    .chapter-card.open .chapter-body { display: block; }
+    .chapter-body h4 {
+      font-size: 13.5px;
+      font-weight: 700;
+      margin: 16px 0 8px;
+      color: var(--text);
+    }
+    .chapter-body p, .chapter-body li { font-size: 14px; color: var(--text-muted); margin: 6px 0; }
+    .chapter-body ul, .chapter-body ol { padding-left: 20px; margin: 6px 0; }
+
+    /* Tables */
+    .table-wrap { overflow-x: auto; margin: 10px 0; border-radius: 8px; border: 1px solid var(--border); }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    th, td {
+      text-align: left;
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tr:last-child td { border-bottom: none; }
+    th {
+      background: var(--surface-2);
+      color: var(--text);
+      font-weight: 700;
+      font-size: 12.5px;
+      white-space: nowrap;
+    }
+
+    /* Callouts & badges */
+    .callout {
+      border-radius: 8px;
+      padding: 11px 14px;
+      font-size: 13.5px;
+      margin: 12px 0;
+      border: 1px solid var(--warn-border);
+      background: var(--warn-soft);
+      color: var(--text);
+    }
+    .callout strong { color: var(--warn); }
+    .callout-info {
+      border-color: var(--border);
+      background: var(--primary-soft);
+    }
+    .callout-info strong { color: var(--primary); }
+    .tag {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 1px 7px;
+      border-radius: 5px;
+      font-family: var(--mono);
+    }
+    .tag-dr { background: var(--dr-soft); color: var(--dr); }
+    .tag-cr { background: var(--cr-soft); color: var(--cr); }
+    code {
+      font-family: var(--mono);
+      font-size: 12.5px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      padding: 1px 5px;
+      border-radius: 5px;
+    }
+    pre.je {
+      font-family: var(--mono);
+      font-size: 12.8px;
+      line-height: 1.65;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--primary);
+      border-radius: 8px;
+      padding: 12px 14px;
+      overflow-x: auto;
+      margin: 8px 0;
+      color: var(--text);
+    }
+
+    /* Trap grid */
+    .trap-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .trap-item {
+      display: flex;
+      gap: 10px;
+      padding: 12px 14px;
+      background: var(--warn-soft);
+      border: 1px solid var(--warn-border);
+      border-radius: 10px;
+      font-size: 13.5px;
+    }
+    .trap-idx {
+      width: 22px;
+      height: 22px;
+      border-radius: 99px;
+      background: var(--warn);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    [data-theme="dark"] .trap-idx { color: #0b1120; }
+
+    /* Formula cards */
+    .formula-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 12px;
+    }
+    .formula-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      box-shadow: var(--shadow);
+    }
+    .formula-ch { font-size: 11.5px; font-weight: 700; color: var(--primary); margin-bottom: 4px; }
+    .formula-en {
+      font-family: var(--mono);
+      font-size: 12.8px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      padding: 8px 10px;
+      border-radius: 7px;
+      margin: 6px 0;
+      word-break: break-word;
+    }
+    .formula-zh { font-size: 13px; color: var(--text-muted); }
+
+    /* Calculator */
+    .calc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
+      margin: 12px 0 16px;
+    }
+    .field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+    .field input {
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-family: var(--mono);
+      font-size: 13.5px;
+    }
+    .field input:focus { outline: none; border-color: var(--primary); }
+
+    /* Flashcards */
+    .fc-wrap {
+      max-width: 660px;
+      margin: 0 auto;
+    }
+    .fc-stage {
+      perspective: 1100px;
+      margin: 18px 0;
+    }
+    .fc-card {
+      position: relative;
+      width: 100%;
+      min-height: 270px;
+      transform-style: preserve-3d;
+      transition: transform 0.5s cubic-bezier(.22, .68, 0, 1.15);
+      cursor: pointer;
+    }
+    .fc-card.flipped { transform: rotateY(180deg); }
+    .fc-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow-lg);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    .fc-back { transform: rotateY(180deg); background: var(--surface-2); }
+    .fc-chip {
+      position: absolute;
+      top: 16px;
+      left: 18px;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .fc-state {
+      position: absolute;
+      top: 16px;
+      right: 18px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text-subtle);
+    }
+    .fc-term { font-size: 26px; font-weight: 800; color: var(--text); margin-bottom: 10px; }
+    .fc-hint { font-size: 12.5px; color: var(--text-subtle); }
+    .fc-zh { font-size: 22px; font-weight: 800; color: var(--primary); margin-bottom: 10px; }
+    .fc-def { font-size: 14.5px; color: var(--text-muted); max-width: 520px; }
+    .fc-actions {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+
+    /* Exam bar */
+    .exam-bar {
+      position: sticky;
+      top: 105px;
+      z-index: 30;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .timer {
+      font-family: var(--mono);
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--primary);
+      font-variant-numeric: tabular-nums;
+      min-width: 82px;
+    }
+    .timer.low { color: var(--danger); }
+    .score-badge {
+      font-size: 14px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 8px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-variant-numeric: tabular-nums;
+    }
+    .q-section-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin: 22px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--primary);
+    }
+    .q-section-title h3 { margin: 0; font-size: 16px; }
+    .q-section-title span { font-size: 12.5px; color: var(--text-subtle); font-weight: 600; }
+
+    .q-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 15px 17px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow);
+      transition: border-color 0.2s;
+    }
+    .q-item.correct { border-color: var(--success-border); background: var(--success-soft); }
+    .q-item.wrong { border-color: var(--danger-border); background: var(--danger-soft); }
+    .q-stem { font-size: 14.5px; font-weight: 600; margin-bottom: 10px; }
+    .q-opts { display: grid; gap: 7px; }
+    .opt-label {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      padding: 8px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      cursor: pointer;
+      font-size: 13.8px;
+      transition: all 0.12s;
+    }
+    .opt-label:hover { border-color: var(--primary); }
+    .opt-label input { margin-top: 3px; accent-color: var(--primary); }
+    .opt-label.is-right { border-color: var(--success); background: var(--success-soft); font-weight: 600; }
+    .opt-label.is-wrong { border-color: var(--danger); background: var(--danger-soft); }
+    .q-exp {
+      display: none;
+      margin-top: 10px;
+      padding: 9px 12px;
+      border-radius: 7px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    .q-exp.show { display: block; }
+
+    .match-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 16px;
+    }
+    @media (max-width: 820px) {
+      .match-grid { grid-template-columns: 1fr; }
+      .exam-bar { position: static; }
+    }
+    .match-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      margin-bottom: 8px;
+      font-size: 13.5px;
+    }
+    .match-row.correct { border-color: var(--success-border); background: var(--success-soft); }
+    .match-row.wrong { border-color: var(--danger-border); background: var(--danger-soft); }
+    .match-row select {
+      padding: 5px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-family: var(--mono);
+      font-size: 13px;
+      min-width: 72px;
+    }
+    .def-list { font-size: 13px; color: var(--text-muted); }
+    .def-list div {
+      padding: 6px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      margin-bottom: 6px;
+      background: var(--surface-2);
+    }
+
+    textarea.scratch {
+      width: 100%;
+      min-height: 92px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-family: var(--mono);
+      font-size: 13px;
+      line-height: 1.5;
+      resize: vertical;
+      margin: 8px 0;
+    }
+    textarea.scratch:focus { outline: none; border-color: var(--primary); }
+    .self-score {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+    .self-score input {
+      width: 58px;
+      padding: 4px 6px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-family: var(--mono);
+      text-align: center;
+    }
+
+    .seg {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--surface-2);
+    }
+    .seg button {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      cursor: pointer;
+    }
+    .seg button.active { background: var(--primary); color: #fff; }
+    [data-theme="dark"] .seg button.active { color: #0b1120; }
+
+    .result-banner {
+      display: none;
+      padding: 16px 20px;
+      border-radius: var(--radius);
+      border: 1px solid var(--primary);
+      background: var(--primary-soft);
+      margin-bottom: 16px;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .result-banner.show { display: flex; }
+
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-subtle);
+      padding: 24px 20px 40px;
+      border-top: 1px solid var(--border);
+    }
+
+    @media print {
+      .topbar, .exam-bar, .fc-actions, .toolbar, .pills, .btn { display: none !important; }
+      .panel { display: block !important; }
+      .chapter-body { display: block !important; }
+      body { background: #fff; color: #000; }
+      .card, .chapter-card, .q-item { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-badge">ACC</div>
+        <div>
+          <div class="brand-title">会计专业英语 · 交互复习与模拟考</div>
+          <div class="brand-sub">Accounting English Study Hub ｜ 10 章重点 · 公式工具 · 术语闪卡 · 100 分模拟卷</div>
+        </div>
+      </div>
+      <div class="header-actions">
+        <div class="progress-pill" title="已标记掌握的章节比例">
+          <span>复习进度</span>
+          <div class="progress-bar-mini"><span id="masteryBar"></span></div>
+          <strong id="masteryText">0/10</strong>
+        </div>
+        <button class="btn btn-sm" id="themeBtn" title="切换深浅色主题">🌙 深色</button>
+      </div>
+    </div>
+    <nav class="nav-tabs" role="tablist">
+      <button class="tab-btn active" data-tab="notes">📚 考试重点</button>
+      <button class="tab-btn" data-tab="teacher">🎓 老师练习题（90题）</button>
+      <button class="tab-btn" data-tab="formulas">🧮 公式与工具</button>
+      <button class="tab-btn" data-tab="cards">🗂️ 术语闪卡</button>
+      <button class="tab-btn" data-tab="exam">📝 全真模拟考（2套）</button>
+    </nav>
+  </header>
+
+  <main class="main">
+    <!-- ==================== TAB 1: NOTES ==================== -->
+    <section id="tab-notes" class="panel active">
+      <div class="hero-grid">
+        <div class="stat-card">
+          <div class="stat-label">覆盖章节</div>
+          <div class="stat-val">10 章 / 50 页</div>
+          <div class="stat-hint">忠实依据《知识点复习讲义.pdf》</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">核心公式</div>
+          <div class="stat-val">26 条</div>
+          <div class="stat-hint">含折旧四法、商誉与坏账调整</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">高频术语闪卡</div>
+          <div class="stat-val" id="statCards">0 / 30</div>
+          <div class="stat-hint">已掌握词汇自动保存本地</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">模拟试卷最高分</div>
+          <div class="stat-val" id="statScore">未提交</div>
+          <div class="stat-hint">按官方 30 题/100 分/120 分钟出卷</div>
+        </div>
+      </div>
+
+      <div class="card" style="border-left:4px solid var(--primary);margin-bottom:18px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px;">
+          <div>
+            <strong style="font-size:15.5px;">🎯 官方考试题型说明（闭卷 · 120 分钟 · 100 分）</strong>
+            <div style="font-size:12.5px;color:var(--text-subtle);">可携带计算器，<strong>计算结果保留两位小数</strong>。</div>
+          </div>
+          <span class="tag tag-dr">共 30 题 / 100 分</span>
+        </div>
+        <div class="table-wrap" style="margin:0;">
+          <table>
+            <thead><tr><th>题型</th><th>题量</th><th>总分值</th><th>考查重点</th></tr></thead>
+            <tbody>
+              <tr><td><strong>专业词汇定义或分类的语句翻译</strong></td><td>5 题</td><td><strong>25 分</strong>（5分/题）</td><td>英译中段落，采分点为专业术语准确表达</td></tr>
+              <tr><td><strong>单项选择题</strong></td><td>10 题</td><td><strong>20 分</strong>（2分/题）</td><td>基础理论、经营活动、投资活动及计算题</td></tr>
+              <tr><td><strong>判断题</strong></td><td>10 题</td><td><strong>10 分</strong>（1分/题）</td><td>概念辨析、账户方向、盘存制与准则规则</td></tr>
+              <tr><td><strong>会计处理题</strong></td><td>5 题</td><td><strong>45 分</strong></td><td><strong>日常经济业务、期末调整、存货、商品购销、固定资产</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <input type="search" id="noteSearch" class="search-input" placeholder="🔍 搜索考点、英文术语、公式（如：FIFO、FOB、IAS 38、NRV、净价法）..." />
+        <button class="btn" id="expandAllBtn">全部展开</button>
+        <button class="btn" id="collapseAllBtn">全部折叠</button>
+      </div>
+
+      <div class="pills" id="chapterPills"></div>
+      <div id="chaptersContainer"></div>
+
+      <div class="card" id="trapsCard">
+        <h3 style="margin:0 0 4px;">⚠️ 考前必防 10 大陷阱清单</h3>
+        <div style="font-size:13px;color:var(--text-subtle);">考前 10 分钟快速过一遍，稳住易丢分细节。</div>
+        <div class="trap-list" id="trapList"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: FORMULAS & TOOLS ==================== -->
+    <section id="tab-formulas" class="panel">
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px;">
+          <div>
+            <h3 style="margin:0;">📊 总价法 vs 净价法 分录切换对照器</h3>
+            <div style="font-size:13px;color:var(--text-subtle);">永续盘存制（Perpetual Inventory System）超高频考点</div>
+          </div>
+          <div class="seg" id="methodRoleSeg">
+            <button class="active" data-role="buyer">买方（Buyer）</button>
+            <button data-role="seller">卖方（Seller）</button>
+          </div>
+        </div>
+        <div class="table-wrap" id="grossNetTable"></div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin:0 0 4px;">⚙️ 折旧四法实时对比计算器</h3>
+        <div style="font-size:13px;color:var(--text-subtle);">默认已填入模拟卷 Problem 5(b) 的参数，可自由修改数值验证不同年份的折旧额（含 DDB 不低于残值保护）。</div>
+        <div class="calc-grid">
+          <div class="field"><label>资产成本 Cost ($)</label><input type="number" id="dcCost" value="65000" min="0" step="1000" /></div>
+          <div class="field"><label>预计残值 Salvage ($)</label><input type="number" id="dcSalvage" value="5000" min="0" step="500" /></div>
+          <div class="field"><label>使用年限 Useful Life (年)</label><input type="number" id="dcLife" value="5" min="1" max="30" /></div>
+          <div class="field"><label>总预计产量 Total Units</label><input type="number" id="dcTotalUnits" value="20000" min="1" step="500" /></div>
+          <div class="field"><label>本期实际产量 Actual Units</label><input type="number" id="dcActualUnits" value="5500" min="0" step="100" /></div>
+        </div>
+        <div class="table-wrap" id="depResultWrap"></div>
+      </div>
+
+      <div class="toolbar">
+        <h3 style="margin:0;">🧮 全书核心公式速查</h3>
+        <input type="search" id="formulaSearch" class="search-input" placeholder="🔍 筛选公式或章节..." style="max-width:320px;margin-left:auto;" />
+      </div>
+      <div class="formula-grid" id="formulaGrid"></div>
+    </section>
+
+    <!-- ==================== TAB 3: FLASHCARDS ==================== -->
+    <section id="tab-cards" class="panel">
+      <div class="fc-wrap">
+        <div class="toolbar" style="justify-content:center;">
+          <select id="fcFilter" class="search-input" style="max-width:260px;flex:none;">
+            <option value="all">全部章节（30 张）</option>
+            <option value="unmastered">仅看未掌握</option>
+          </select>
+          <button class="btn" id="fcShuffle">🔀 随机洗牌</button>
+          <button class="btn" id="fcReset">重置进度</button>
+        </div>
+
+        <div style="text-align:center;font-size:13px;color:var(--text-subtle);">
+          第 <strong id="fcIdx">1</strong> / <span id="fcTotal">30</span> 张 ｜ 已掌握 <strong id="fcMastered">0</strong> 张（点击卡片翻转，键盘 ← → 切换、空格翻转）
+        </div>
+
+        <div class="fc-stage">
+          <div class="fc-card" id="fcCard">
+            <div class="fc-face fc-front">
+              <span class="fc-chip" id="fcChapter">Ch 1</span>
+              <span class="fc-state" id="fcState"></span>
+              <div class="fc-term" id="fcTerm">Going concern</div>
+              <div class="fc-hint">点击卡片查看中文与核心定义</div>
+            </div>
+            <div class="fc-face fc-back">
+              <span class="fc-chip" id="fcChapterB">Ch 1</span>
+              <div class="fc-zh" id="fcZh">持续经营</div>
+              <div class="fc-def" id="fcDef"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="fc-actions">
+          <button class="btn" id="fcPrev">← 上一张</button>
+          <button class="btn" id="fcReviewBtn">🔁 需复习</button>
+          <button class="btn btn-success" id="fcMasterBtn">✓ 已掌握</button>
+          <button class="btn" id="fcNext">下一张 →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: MOCK EXAM (OFFICIAL BLUEPRINT) ==================== -->
+    <section id="tab-exam" class="panel">
+      <div class="card" style="padding:14px 18px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-left:4px solid var(--primary);">
+        <div>
+          <strong style="font-size:15px;">闭卷仿真试卷（120 分钟 · 30 题 · 100 分）</strong>
+          <div style="font-size:12.5px;color:var(--text-subtle);">翻译 5 题(25分) + 单选 10 题(20分) + 判断 10 题(10分) + 会计处理 5 题(45分) ｜ 计算结果保留两位小数</div>
+        </div>
+        <div class="seg" id="paperSeg">
+          <button class="active" data-paper="A">押题卷 A（基础全覆盖）</button>
+          <button data-paper="B">冲刺卷 B（进阶变式）</button>
+        </div>
+      </div>
+
+      <div class="exam-bar">
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+          <span class="timer" id="examTimer">120:00</span>
+          <button class="btn btn-sm" id="timerStart">▶ 开始计时</button>
+          <button class="btn btn-sm" id="timerPause">⏸ 暂停</button>
+          <button class="btn btn-sm" id="timerReset">↻ 重置</button>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          <span class="score-badge" id="liveScore">客观题：— / 30 ｜ 总分：— / 100</span>
+          <button class="btn btn-primary btn-sm" id="gradeBtn">提交客观题判分（30分）</button>
+          <button class="btn btn-sm" id="toggleAllExpBtn">展开本卷解析</button>
+          <button class="btn btn-sm btn-ghost" id="resetExamBtn">清空本卷作答</button>
+        </div>
+      </div>
+
+      <div class="result-banner" id="resultBanner">
+        <div>
+          <strong style="font-size:16px;" id="bannerTitle">客观题判分完成！</strong>
+          <div style="font-size:13px;color:var(--text-muted);" id="bannerSub"></div>
+        </div>
+        <div style="font-size:22px;font-weight:800;color:var(--primary);font-variant-numeric:tabular-nums;" id="bannerScore">0 / 100</div>
+      </div>
+
+      <div class="q-section-title">
+        <h3>一、专业词汇定义或分类的语句翻译</h3>
+        <span>5 题 × 5 分 = 25 分（试写后展开参考译文并自评得分）</span>
+      </div>
+      <div id="exTransContainer"></div>
+
+      <div class="q-section-title">
+        <h3>二、单项选择题（Multiple Choice）</h3>
+        <span>10 题 × 2 分 = 20 分（自动判分）</span>
+      </div>
+      <div id="exMcqContainer"></div>
+
+      <div class="q-section-title">
+        <h3>三、判断题（True / False）</h3>
+        <span>10 题 × 1 分 = 10 分（自动判分）</span>
+      </div>
+      <div id="exTfContainer"></div>
+
+      <div class="q-section-title">
+        <h3>四、会计处理题（Accounting Treatments）</h3>
+        <span>共 5 题 = 45 分（日常经济业务 · 期末调整 · 存货 · 商品购销 · 固定资产）</span>
+      </div>
+      <div id="exProbContainer"></div>
+    </section>
+
+    <!-- ==================== TAB 5: TEACHER PRACTICE PACKET ==================== -->
+    <section id="tab-teacher" class="panel">
+      <div class="exam-bar">
+        <div>
+          <strong style="font-size:15px;">🎓 老师发放《会计专业英语》练习题（原题全收录）</strong>
+          <div style="font-size:12px;color:var(--text-subtle);">一、术语翻译 20 题 ｜ 二、单选 50 题（基础 18 + 经营 18 + 投资 14）｜ 三、判断 20 题</div>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          <span class="score-badge" id="tpScore">客观题：— / 70</span>
+          <button class="btn btn-primary btn-sm" id="tpGradeBtn">提交判分（70题）</button>
+          <button class="btn btn-sm" id="tpWrongOnlyBtn">仅看错题</button>
+          <button class="btn btn-sm" id="tpToggleTransBtn">展开全部译文</button>
+          <button class="btn btn-sm btn-ghost" id="tpResetBtn">清空作答</button>
+        </div>
+      </div>
+
+      <div class="callout callout-info" style="margin-bottom:16px;">
+        <strong>💡 考试风向提醒（从老师原题提取）：</strong>
+        本套练习新增/强化了几个高概率考点：① <code>Sales Discounts</code> 属 <strong>Contra revenue account</strong>；② 买地承担前业主<strong>欠缴房产税</strong>及计划<strong>立即拆除的旧房</strong>均全部计入 <strong>Land</strong>；③ 员工士气（employee morale）不入账属 <strong>Money measurement principle</strong>；④ 长期应付票据按现值入账（PV = 500,000 / 1.08⁴ ≈ $367,516）并按实际利率确认首年利息费用（≈ $29,401）；⑤ 连环商品购销（含退货+恢复存货+折扣期内收款）。
+      </div>
+
+      <div class="pills" id="tpJumpPills">
+        <button class="pill active" data-tpview="all">全部题型</button>
+        <button class="pill" data-tpview="trans">一、术语翻译（20）</button>
+        <button class="pill" data-tpview="mcq1">二(一) 基础理论（1–18）</button>
+        <button class="pill" data-tpview="mcq2">二(二) 经营活动（19–36）</button>
+        <button class="pill" data-tpview="mcq3">二(三) 投资活动（37–50）</button>
+        <button class="pill" data-tpview="tf">三、判断题（20）</button>
+      </div>
+
+      <div id="tpTransSection">
+        <div class="q-section-title">
+          <h3>一、专业术语翻译（英译中）</h3>
+          <span>20 题（先写译文或心译，再点击展开参考译文）</span>
+        </div>
+        <div id="tpTransContainer"></div>
+      </div>
+
+      <div id="tpMcq1Section">
+        <div class="q-section-title">
+          <h3>二、单项选择题 —（一）基础理论</h3>
+          <span>Q1–Q18</span>
+        </div>
+        <div id="tpMcq1Container"></div>
+      </div>
+
+      <div id="tpMcq2Section">
+        <div class="q-section-title">
+          <h3>二、单项选择题 —（二）经营活动</h3>
+          <span>Q19–Q36</span>
+        </div>
+        <div id="tpMcq2Container"></div>
+      </div>
+
+      <div id="tpMcq3Section">
+        <div class="q-section-title">
+          <h3>二、单项选择题 —（三）投资活动</h3>
+          <span>Q37–Q50</span>
+        </div>
+        <div id="tpMcq3Container"></div>
+      </div>
+
+      <div id="tpTfSection">
+        <div class="q-section-title">
+          <h3>三、判断题（True / False）</h3>
+          <span>20 题</span>
+        </div>
+        <div id="tpTfContainer"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    会计专业英语交互复习网页 ｜ 依据《会计专业英语_知识点复习讲义.pdf》生成 ｜ 所有进度与作答均自动保存在浏览器本地（localStorage），可离线使用。
+  </footer>
+
+  <script>
+    /* ============================================================
+       DATA: CHAPTER NOTES, FORMULAS, TRAPS, FLASHCARDS, EXAM
+    ============================================================ */
+    const CHAPTERS = [
+      {
+        id: "ch1", num: "CH 1", title: "Accounting Assumptions & Principles", zh: "会计假设与原则", pages: "p. 02–05",
+        html: `
+          <h4>1. 四大基本假设（Accounting Assumptions）</h4>
+          <div class="table-wrap"><table>
+            <thead><tr><th>英文术语</th><th>中文</th><th>核心记忆点</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Accounting entity</strong></td><td>会计主体</td><td>企业财务活动与业主个人及其他组织严格区分（业主个人生活支出不计入企业费用）。</td></tr>
+              <tr><td><strong>Going concern</strong> <em>(Continuity)</em></td><td>持续经营</td><td>除非有相反确凿证据，企业将在可预见的未来持续经营。</td></tr>
+              <tr><td><strong>Measuring unit</strong></td><td>货币计量</td><td>只有能够用货币可靠计量的经济信息才会被记录。</td></tr>
+              <tr><td><strong>Accounting period</strong> <em>(period-of-time)</em></td><td>会计分期</td><td>划分为月度、季度、年度；<strong>是期末调整分录（adjusting entries）的基础</strong>。</td></tr>
+            </tbody>
+          </table></div>
+          <h4>2. 八大会计原则（IFRS / GAAP）</h4>
+          <div class="table-wrap"><table>
+            <thead><tr><th>原则</th><th>中文</th><th>关键特征</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Relevance</strong></td><td>相关性</td><td>能够影响信息使用者的决策（influence users' decisions）。</td></tr>
+              <tr><td><strong>Objectivity</strong></td><td>客观性</td><td>独立且有客观无偏的证据支持（unbiased evidence）。</td></tr>
+              <tr><td><strong>Materiality</strong></td><td>重要性</td><td>记录重要数据，忽略无关紧要的信息（leave out insignificant info）。</td></tr>
+              <tr><td><strong>Consistency</strong></td><td>一致性</td><td>选定方法后持续沿用，直到出现明显更好的方法。</td></tr>
+              <tr><td><strong>Conservatism</strong></td><td>谨慎性</td><td>同一交易有两个金额可选时，记录较低者（lower-value transaction）。</td></tr>
+              <tr><td><strong>Adequate disclosure</strong></td><td>充分披露</td><td>在报表内或附注中披露所有可能影响读者理解的信息。</td></tr>
+              <tr><td><strong>Matching</strong></td><td>配比原则</td><td><em>“Let the expense follow the revenues.”</em> 确认收入的同时确认相关费用。</td></tr>
+              <tr><td><strong>Cost</strong></td><td>成本原则</td><td>资产、负债和权益投资按原始购买成本（original purchase cost）入账。</td></tr>
+            </tbody>
+          </table></div>
+          <h4>3. 费用确认（Expense Recognition）</h4>
+          <ul>
+            <li><strong>Cash basis（收付实现制）</strong>：收到现金确认收入，支付现金确认费用。</li>
+            <li><strong>Accrual basis（权责发生制）</strong>：赚取（earned）时确认收入，发生（incurred）时确认费用。</li>
+            <li><strong>Product costs（产品成本）</strong>保留在存货中直至售出；<strong>Period costs（期间费用，如办公租金、行政工资）</strong>发生当期直接计入费用。</li>
+          </ul>
+        `
+      },
+      {
+        id: "ch2", num: "CH 2", title: "Financial Statements", zh: "财务报表", pages: "p. 06–08",
+        html: `
+          <h4>1. 四张主要财务报表</h4>
+          <div class="table-wrap"><table>
+            <thead><tr><th>报表名称</th><th>中文</th><th>时间属性 Timing</th><th>主要用途</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Income statement</strong></td><td>利润表</td><td><strong>Over a period</strong>（时期）</td><td>收入、费用与净利润/亏损 → 评估盈利能力（profitability）</td></tr>
+              <tr><td><strong>Statement of owner's equity</strong></td><td>所有者权益变动表</td><td><strong>Over a period</strong>（时期）</td><td>净利润/亏损、业主投入与提款如何改变权益</td></tr>
+              <tr><td><strong>Balance sheet</strong></td><td>资产负债表</td><td><strong>At a point in time</strong>（时点）</td><td>资产、负债与权益 → 评估流动性（liquidity）与财务结构</td></tr>
+              <tr><td><strong>Statement of cash flows</strong></td><td>现金流量表</td><td><strong>Over a period</strong>（时期）</td><td>经营/投资/筹资现金流 → 评估未来产生现金流的能力</td></tr>
+            </tbody>
+          </table></div>
+          <div class="callout"><strong>⚠️ 易错点：</strong>只有 <strong>Balance sheet（资产负债表）</strong> 是时点报表（at a point in time），其余三张均为时期报表（over a period）。</div>
+          <h4>2. 年报、附注与报表可比性</h4>
+          <ul>
+            <li>官方来源：公司官网 Investor relations 或证券监管机构申报系统，注意核对会计年度（fiscal year）。</li>
+            <li><strong>Notes（附注）</strong>：补充说明会计政策、报表项目及其他重要事项。</li>
+            <li><strong>可比性检查（Comparability）</strong>：比较总资产前需确认 <strong>reporting date（报告日）、currency（币种）、units（单位）、consolidated group（是否合并报表）</strong>。</li>
+          </ul>
+        `
+      },
+      {
+        id: "ch3", num: "CH 3", title: "Double-Entry Accounting", zh: "复式记账", pages: "p. 09–11",
+        html: `
+          <h4>1. 借贷规则与正常余额（Normal Balance）</h4>
+          <div class="table-wrap"><table>
+            <thead><tr><th>账户类别</th><th>增加</th><th>减少</th><th>正常余额</th></tr></thead>
+            <tbody>
+              <tr><td>Assets, expenses, owner's withdrawals（资产、费用、提款）</td><td><span class="tag tag-dr">Dr 借方</span></td><td><span class="tag tag-cr">Cr 贷方</span></td><td><span class="tag tag-dr">Debit</span></td></tr>
+              <tr><td>Liabilities, owner's capital, revenue（负债、资本、收入）</td><td><span class="tag tag-cr">Cr 贷方</span></td><td><span class="tag tag-dr">Dr 借方</span></td><td><span class="tag tag-cr">Credit</span></td></tr>
+              <tr><td>Contra-assets（备抵账户，如 Accumulated Depreciation）</td><td><span class="tag tag-cr">Cr 贷方</span></td><td><span class="tag tag-dr">Dr 借方</span></td><td><span class="tag tag-cr">Credit</span></td></tr>
+            </tbody>
+          </table></div>
+          <h4>2. 账务处理流程与服务企业分录要点</h4>
+          <p><code>Source Documents</code> 原始凭证 → <code>Journal Vouchers</code> 记账凭证 → <code>General Journal</code> 普通日记账（日期顺序、借上贷下缩进） → <code>General Ledger</code> 分类账（<strong>Posting 过账</strong>，T-account 左借右贷）。</p>
+          <div class="callout"><strong>⚠️ 易错点：</strong>① 同类账户一增一减也可构成平衡分录（如收回客户欠款）；② 业主投入的设备按<strong>投入时的公允价值</strong>入账；③ 业主提款（Withdrawals）<strong>不是费用</strong>，直接减少权益。</div>
+        `
+      },
+      {
+        id: "ch4", num: "CH 4", title: "Adjusting Entries", zh: "期末调整", pages: "p. 12–17",
+        html: `
+          <div class="callout"><strong>⚠️ 黄金定律：</strong>四类期末调整分录通常涉及<strong>一个资产负债表账户 + 一个利润表账户</strong>，且<strong>均不涉及现金（Cash）</strong>！</div>
+          <div class="table-wrap"><table>
+            <thead><tr><th>类别</th><th>类型</th><th>发生时</th><th>期末调整分录</th><th>下期结算</th></tr></thead>
+            <tbody>
+              <tr><td>Deferral 递延<br>（现金在先）</td><td><strong>Prepaid expense</strong><br>预付费用</td><td>Dr Prepaid Ins.<br>&nbsp;&nbsp;Cr Cash</td><td>Dr Insurance Exp.<br>&nbsp;&nbsp;Cr Prepaid Ins.</td><td>—</td></tr>
+              <tr><td>Deferral 递延<br>（现金在先）</td><td><strong>Unearned revenue</strong><br>递延收入</td><td>Dr Cash<br>&nbsp;&nbsp;Cr Unearned Rev.</td><td>Dr Unearned Rev.<br>&nbsp;&nbsp;Cr Service Rev.</td><td>—</td></tr>
+              <tr><td>Accrual 应计<br>（确认在先）</td><td><strong>Accrued expense</strong><br>应计费用</td><td>—</td><td>Dr Salaries Exp.<br>&nbsp;&nbsp;Cr Salaries Payable</td><td>Dr Salaries Payable<br>&nbsp;&nbsp;Cr Cash</td></tr>
+              <tr><td>Accrual 应计<br>（确认在先）</td><td><strong>Accrued revenue</strong><br>应计收入</td><td>—</td><td>Dr Accounts Rec.<br>&nbsp;&nbsp;Cr Service Rev.</td><td>Dr Cash<br>&nbsp;&nbsp;Cr Accounts Rec.</td></tr>
+            </tbody>
+          </table></div>
+          <ul>
+            <li><strong>Adjusted trial balance（调整后试算平衡表）</strong>：无法发现<strong>整笔漏记</strong>或<strong>借贷双方同时记错科目</strong>。</li>
+          </ul>
+        `
+      },
+      {
+        id: "ch5", num: "CH 5", title: "Merchandising", zh: "商品购销", pages: "p. 18–27",
+        html: `
+          <h4>1. 永续盘存制 vs 定期盘存制</h4>
+          <div class="table-wrap"><table>
+            <thead><tr><th>项目</th><th>Perpetual（永续）</th><th>Periodic（定期）</th></tr></thead>
+            <tbody>
+              <tr><td>存货更新</td><td>每次购销实时更新</td><td>期末盘点后更新</td></tr>
+              <tr><td>购货</td><td><code>Dr Inventory</code></td><td><code>Dr Purchases</code>（临时账户）</td></tr>
+              <tr><td>销售</td><td>确认收入 + <code>Dr COGS / Cr Inventory</code></td><td>只确认收入，不结转成本</td></tr>
+              <tr><td>购货退回</td><td><code>Cr Inventory</code></td><td><code>Cr Purchase Returns & Allowances</code></td></tr>
+            </tbody>
+          </table></div>
+          <h4>2. 商业折扣、现金折扣与 FOB 条款</h4>
+          <ul>
+            <li><strong>Trade discount（商业折扣）</strong>：目录价减让，直接按折后价入账。</li>
+            <li><strong>Cash discount（现金折扣）</strong>：如 <code>2/10, n/30</code>。<strong>折扣期与信用期从发票日次日起算</strong>；先扣退货折让再算折扣；单独付给承运人的运费不计入折扣基数。</li>
+            <li><strong>FOB shipping point（装运点交货）</strong>：在途商品归<strong>买方</strong>，买方付运费（永续记 <code>Merchandise Inventory</code>，定期记 <code>Freight-In</code>）。</li>
+            <li><strong>FOB destination（目的地交货）</strong>：在途商品归<strong>卖方</strong>，卖方付运费（记 <code>Delivery Expense</code>）。</li>
+            <li><strong>Return vs Allowance</strong>：退回需恢复无瑕疵存货；折让只降价、买方保留商品，卖方无须恢复存货。</li>
+          </ul>
+          <div class="callout callout-info"><strong>💡 提示：</strong>前往「🧮 公式与工具」标签页，可交互切换查看永续盘存制下<strong>总价法 vs 净价法（买方/卖方）</strong>的完整对照分录。</div>
+        `
+      },
+      {
+        id: "ch6", num: "CH 6", title: "Inventory Cost Flow", zh: "存货计价", pages: "p. 28–30",
+        html: `
+          <div class="table-wrap"><table>
+            <thead><tr><th>方法</th><th>逻辑</th><th>永续 vs 定期差异</th></tr></thead>
+            <tbody>
+              <tr><td><strong>FIFO（先进先出）</strong></td><td>先购入先发出；最新成本留作期末存货</td><td>两种盘存制结果<strong>通常相同</strong></td></tr>
+              <tr><td><strong>LIFO（后进先出）</strong></td><td>后购入先发出；早期成本留作期末存货</td><td>因购销时点不同<strong>可能产生差异</strong></td></tr>
+              <tr><td><strong>Weighted average（加权平均）</strong></td><td>按平均单位成本计价</td><td>永续：移动加权平均；定期：期末一次加权平均</td></tr>
+              <tr><td><strong>Specific identification（个别计价）</strong></td><td>逐件追踪实际成本</td><td>适用于汽车、珠宝等高价值低周转商品</td></tr>
+            </tbody>
+          </table></div>
+          <div class="callout"><strong>⚠️ 物价持续上涨（Rising prices）必背排序：</strong><br/>• COGS：<code>LIFO &gt; Weighted Average &gt; FIFO</code><br/>• 毛利润 / 期末存货：<code>FIFO &gt; Weighted Average &gt; LIFO</code></div>
+        `
+      },
+      {
+        id: "ch7", num: "CH 7", title: "Cash and Receivables", zh: "现金与应收款项", pages: "p. 31–36",
+        html: `
+          <h4>1. 现金列报（Reporting Cash）</h4>
+          <ul>
+            <li><strong>Cash</strong>：库存现金 + 可随时支用的活期存款。</li>
+            <li><strong>Post-dated checks（远期支票）</strong>：报告日之后日期的支票，到期日前列报为 <strong>receivable</strong>。</li>
+            <li><strong>Cash equivalents（现金等价物）</strong>：短期（<strong>3 个月</strong>）、高流动性、易变现、价值变动风险极小的投资。</li>
+            <li><strong>Restricted cash（受限现金）</strong>：扩建厂房、偿还长债、补偿性余额等，与普通现金<strong>分开列报</strong>。</li>
+          </ul>
+          <h4>2. 坏账备抵法核心分录</h4>
+          <pre class="je">计提：Dr Bad Debt Expense          Cr Allowance for Doubtful Accounts
+核销：Dr Allowance for Doubtful    Cr Accounts Receivable  （⚠️ NRV 不变！）
+收回：① Dr Accounts Receivable    Cr Allowance for Doubtful Accounts
+      ② Dr Cash                  Cr Accounts Receivable</pre>
+          <h4>3. 销售百分比法 vs 余额百分比法</h4>
+          <div class="table-wrap"><table>
+            <thead><tr><th>维度</th><th>Percentage-of-Sales（销售百分比法）</th><th>Percentage-of-Receivables（余额百分比法）</th></tr></thead>
+            <tbody>
+              <tr><td>别称</td><td>Income statement approach（利润表法）</td><td>资产负债表法（单一综合比率 / 账龄分析表）</td></tr>
+              <tr><td>计算结果</td><td><strong>本期坏账费用</strong></td><td><strong>坏账准备期末应有贷方余额</strong></td></tr>
+              <tr><td>调整前余额</td><td><strong>忽略</strong></td><td>贷方：<code>应有 − 现有贷方</code>（超额则冲回）；借方：<code>应有 + 现有借方</code></td></tr>
+            </tbody>
+          </table></div>
+        `
+      },
+      {
+        id: "ch8", num: "CH 8", title: "Property, Plant, and Equipment", zh: "固定资产购建", pages: "p. 37–41",
+        html: `
+          <h4>1. 成本归集：资本化 vs 费用化</h4>
+          <div class="table-wrap"><table>
+            <thead><tr><th>类别</th><th>计入初始成本（Capitalize）</th><th>注意 / 费用化项目</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Land（土地）</strong></td><td>买价、法律/产权/经纪费、清理整平、拆除旧房净成本（拆除费 − 残料收入）</td><td><strong>一般不计提折旧</strong></td></tr>
+              <tr><td><strong>Land improvements</strong></td><td>围栏、硬化停车场、室外照明等</td><td>寿命有限，<strong>需计提折旧</strong></td></tr>
+              <tr><td><strong>Buildings（建筑物）</strong></td><td>开挖至完工的材料、人工、施工间接费、专业费、建筑许可</td><td>未用完的施工保险退费<strong>冲减成本</strong>；与土地分开折旧</td></tr>
+              <tr><td><strong>Equipment（设备）</strong></td><td>净买价、经纪/法律费、运费装卸、在途保险、专用地基、安装调试与试车费</td><td><strong>员工培训、无关行政工资、广告、日常维修保养 → 当期费用</strong>；达到预定可使用状态开始折旧</td></tr>
+            </tbody>
+          </table></div>
+          <h4>2. 特殊购置与利息资本化</h4>
+          <ul>
+            <li><strong>Lump-sum purchases（一揽子购置）</strong>：按各自<strong>公允价值比例</strong>分摊总买价。</li>
+            <li><strong>Non-monetary exchanges（非货币性资产交换）</strong>：具有<strong>商业实质</strong>（未来现金流时间、风险或金额预计改变）时，<strong>立即确认交换损益</strong>。</li>
+            <li><strong>利息资本化</strong>：开始三条件（支出已发生 + 建造活动进行中 + 利息已发生）；结束（实质完工可使用）。取 <strong><code>min(可避免利息 avoidable interest, 实际利息 actual interest)</code></strong>。</li>
+          </ul>
+        `
+      },
+      {
+        id: "ch9", num: "CH 9", title: "Depreciation", zh: "固定资产折旧", pages: "p. 42–43",
+        html: `
+          <ul>
+            <li><strong>三大分摊术语</strong>：固定资产 → <code>Depreciation</code>（折旧）；有限寿命无形资产 → <code>Amortization</code>（摊销）；矿产资源 → <code>Depletion</code>（折耗）。</li>
+            <li><strong>分录</strong>：<code>Dr Depreciation Expense / Cr Accumulated Depreciation</code>。<strong>处置前先补提截至处置日的折旧！</strong></li>
+            <li><strong>四种方法</strong>：直线法（年中按月折算）、年数总和法（加速）、余额递减法（加速，<strong>DDB 期初不扣残值，但不得折旧至残值以下</strong>）、工作量法。</li>
+          </ul>
+          <div class="callout callout-info"><strong>💡 提示：</strong>前往「🧮 公式与工具」使用<strong>折旧四法实时对比计算器</strong>动手验证。</div>
+        `
+      },
+      {
+        id: "ch10", num: "CH 10", title: "Intangible Assets and Goodwill", zh: "无形资产与商誉", pages: "p. 44–50",
+        html: `
+          <h4>1. 无形资产特征与分类（IAS 38）</h4>
+          <p>三大特征：<strong>identifiable（可辨认）</strong>、<strong>lack physical existence（无实物形态）</strong>、<strong>non-monetary（非货币性）</strong>。</p>
+          <p>五大类：营销类（商标、域名）、客户类（客户名单）、艺术类（版权）、合同类（特许权、许可证）、技术类（专利、技术秘密）。</p>
+          <p><strong>专利权（Patent）</strong>：法定 20 年，按<strong>法定寿命与有用寿命中较短者</strong>摊销。</p>
+          <h4>2. 研发支出（R&D）—— IAS 38 第 57 段六项资本化条件</h4>
+          <p><strong>研究阶段（Research）</strong>一律费用化；<strong>开发阶段（Development）</strong>必须同时满足以下 6 项才开始资本化：</p>
+          <ol>
+            <li><strong>Technical feasibility</strong>（技术可行性）</li>
+            <li><strong>Intention to complete</strong>（完成意图）</li>
+            <li><strong>Ability to use or sell</strong>（使用或出售的能力）</li>
+            <li><strong>Future economic benefits</strong>（未来经济利益很可能流入）</li>
+            <li><strong>Adequate resources</strong>（充足的技术、财务及其他资源）</li>
+            <li><strong>Reliable measurement</strong>（支出能够可靠计量）</li>
+          </ol>
+          <h4>3. 摊销、商誉与减值（IAS 36）</h4>
+          <div class="table-wrap"><table>
+            <thead><tr><th>项目</th><th>是否摊销</th><th>减值测试</th><th>特别规则</th></tr></thead>
+            <tbody>
+              <tr><td>Limited-life intangibles</td><td>是</td><td>每年评估</td><td><code>减值损失 = 账面价值 − 可收回金额</code></td></tr>
+              <tr><td>Indefinite-life intangibles</td><td>否</td><td>至少每年一次</td><td>同上</td></tr>
+              <tr><td><strong>Goodwill（商誉）</strong></td><td>否</td><td>至少每年一次（按 <strong>CGU</strong>）</td><td>仅企业合并确认，禁自创；<strong>减值损失严禁转回！</strong></td></tr>
+            </tbody>
+          </table></div>
+        `
+      }
+    ];
+
+    const TRAPS = [
+      "只有 <strong>Balance sheet</strong> 是时点报表（at a point in time），其余三张主表均为时期报表（over a period）。",
+      "四类期末调整分录（预付/预收/应计）<strong>均不涉及 Cash</strong>；试算平衡无法发现整笔漏记或双方同时记错科目。",
+      "业主投入设备按<strong>公允价值</strong>入账；业主提款（Withdrawals）不是费用，直接减少权益。",
+      "现金折扣计算：<strong>先扣退货折让、不计单独运费、发票次日起算</strong>；净价法下卖方逾期前先调增 A/R 并贷记 Sales Discounts Forfeited。",
+      "物价上涨时：<strong>FIFO 期末存货高、利润高、COGS 低；LIFO 反之</strong>；FIFO 在永续/定期下通常相同，LIFO 可能不同。",
+      "<strong>远期支票（Post-dated checks）</strong>列为 receivable；现金等价物指 <strong>3 个月</strong>内到期的短期高流动性投资。",
+      "备抵法下<strong>核销坏账不改变应收账款净额 NRV</strong>；销售百分比法忽略期初余额，余额百分比法须对比期初借/贷余额。",
+      "<strong>Land</strong> 不折旧，<strong>Land improvements</strong> 要折旧；设备员工培训费与日常维修费费用化，安装与试车费资本化。",
+      "DDB 双倍余额递减法<strong>期初不扣残值</strong>，但<strong>最终不得低于残值</strong>；资产处置前先补提截至处置日折旧。",
+      "<strong>研究支出</strong>全费用化，<strong>开发支出</strong>须同时满足 IAS 38 六项条件；自创商誉禁确认，<strong>商誉减值禁转回</strong>。"
+    ];
+
+    const FORMULAS = [
+      { ch: "CH 2", en: "Assets = Liabilities + Owners' Equity", zh: "基本会计等式" },
+      { ch: "CH 2", en: "Net income (loss) = Revenues − Expenses", zh: "净利润 / 净亏损" },
+      { ch: "CH 2", en: "ΔAssets = ΔLiabilities + ΔOwners' Equity", zh: "会计等式变动式" },
+      { ch: "CH 3", en: "Ending equity = Beginning equity + Contributions + Net income − Withdrawals", zh: "期末所有者权益" },
+      { ch: "CH 4", en: "Expired cost = Opening prepayment + New prepayments − Unexpired cost at period-end", zh: "本期耗用预付费用" },
+      { ch: "CH 4", en: "Total earned to date = Fee per service × Completed equal-priced services", zh: "累计已实现递延收入" },
+      { ch: "CH 5", en: "Net sales = Sales revenue − Sales returns & allowances − Sales discounts", zh: "销售净额" },
+      { ch: "CH 5", en: "Gross profit = Net sales − Cost of goods sold", zh: "毛利润" },
+      { ch: "CH 5", en: "Net income = Gross profit − Expenses", zh: "净利润（假设无其他收入或利得）" },
+      { ch: "CH 5", en: "Purchase discount = Balance after returns & allowances × Discount rate", zh: "购货现金折扣" },
+      { ch: "CH 5", en: "Net amount = Invoice amount × (1 − Discount rate)", zh: "净价法入账金额" },
+      { ch: "CH 6", en: "Net purchases = Purchases − Purchase returns & allowances − Purchase discounts", zh: "购货净额" },
+      { ch: "CH 6", en: "COGAFS = Beginning inventory + Net purchases + Freight-in", zh: "可供销售商品成本" },
+      { ch: "CH 6", en: "COGS = COGAFS − Ending inventory", zh: "销货成本" },
+      { ch: "CH 6", en: "Weighted avg unit cost = COGAFS ÷ Units available for sale", zh: "定期加权平均单位成本" },
+      { ch: "CH 7", en: "Simple interest = Principal × Annual rate × Fraction of a year", zh: "票据单利" },
+      { ch: "CH 7", en: "NRV = Accounts receivable − Allowance for doubtful accounts", zh: "应收账款净额" },
+      { ch: "CH 7", en: "Bad Debts Expense = Estimated % × Credit Sales", zh: "销售百分比法坏账费用" },
+      { ch: "CH 7", en: "Adj (Cr bal) = Required − Existing Cr | Adj (Dr bal) = Required + Existing Dr", zh: "余额百分比法调整额" },
+      { ch: "CH 8", en: "Capitalized interest = min(Avoidable interest, Actual interest)", zh: "建造期间利息资本化" },
+      { ch: "CH 9", en: "Depreciable amount = Asset cost − Estimated residual value", zh: "应计折旧额" },
+      { ch: "CH 9", en: "Carrying amount = Cost − Accumulated dep. − Accumulated impairment", zh: "账面价值" },
+      { ch: "CH 9", en: "SL = (Cost − Salvage) ÷ Life | DDB = Opening BV × (2 ÷ Life)", zh: "直线法 / 双倍余额递减法" },
+      { ch: "CH 9", en: "SYD = Depreciable × Remaining life ÷ [n(n+1)/2]", zh: "年数总和法" },
+      { ch: "CH 10", en: "Goodwill = P − (A − L)", zh: "商誉 = 购买价 − 可辨认净资产公允价值" },
+      { ch: "CH 10", en: "Impairment loss = Carrying amount − Recoverable amount", zh: "减值损失（当可收回 < 账面）" }
+    ];
+
+    const GROSS_NET_DATA = {
+      buyer: [
+        ["赊购商品", "Dr Merchandise Inventory（全额）<br>Cr Accounts Payable（全额）", "Dr Merchandise Inventory（净额）<br>Cr Accounts Payable（净额）"],
+        ["支付进货运费", "Dr Merchandise Inventory<br>Cr Cash", "Dr Merchandise Inventory<br>Cr Cash"],
+        ["购货退回/折让", "Dr Accounts Payable（全额）<br>Cr Merchandise Inventory（全额）", "Dr Accounts Payable（<strong>净额</strong>）<br>Cr Merchandise Inventory（<strong>净额</strong>）"],
+        ["折扣期内付款", "Dr Accounts Payable（余额）<br>Cr Cash（净额）<br>Cr Merchandise Inventory（折扣）", "Dr Accounts Payable（净额）<br>Cr Cash（净额）"],
+        ["超过折扣期付款", "Dr Accounts Payable（全额）<br>Cr Cash（全额）", "Dr Accounts Payable（净额）<br>Dr <strong>Discounts Lost</strong>（丧失折扣）<br>Cr Cash（全额）"]
+      ],
+      seller: [
+        ["赊销确认收入", "Dr Accounts Receivable（全额）<br>Cr Sales Revenue（全额）", "Dr Accounts Receivable（净额）<br>Cr Sales Revenue（净额）"],
+        ["结转销货成本", "Dr COGS<br>Cr Merchandise Inventory", "Dr COGS<br>Cr Merchandise Inventory"],
+        ["销货退回/折让", "Dr Sales Returns & Allowances（全额）<br>Cr Accounts Receivable（全额）", "Dr Sales Returns & Allowances（<strong>净额</strong>）<br>Cr Accounts Receivable（<strong>净额</strong>）"],
+        ["无瑕疵品退回", "Dr Merchandise Inventory<br>Cr COGS", "Dr Merchandise Inventory<br>Cr COGS"],
+        ["折扣期内收款", "Dr Cash（净额）<br>Dr <strong>Sales Discounts</strong>（折扣）<br>Cr Accounts Receivable（全额）", "Dr Cash（净额）<br>Cr Accounts Receivable（净额）"],
+        ["<strong>折扣期满未收款</strong>", "—", "Dr Accounts Receivable（失效折扣）<br>Cr <strong>Sales Discounts Forfeited</strong>"],
+        ["超过折扣期收款", "Dr Cash（全额）<br>Cr Accounts Receivable（全额）", "Dr Cash（全额）<br>Cr Accounts Receivable（全额）"]
+      ]
+    };
+
+    const FLASHCARDS = [
+      { ch: "CH 1", en: "Accounting entity", zh: "会计主体", def: "将企业的财务活动与业主个人及其他组织严格区分开来记录。" },
+      { ch: "CH 1", en: "Going concern", zh: "持续经营假设", def: "除非有相反确凿证据，否则假定企业在可预见的未来持续经营（又称 Continuity）。" },
+      { ch: "CH 1", en: "Measuring unit", zh: "货币计量假设", def: "只有能用货币可靠计量的经济信息才会被纳入会计记录。" },
+      { ch: "CH 1", en: "Conservatism principle", zh: "谨慎性原则", def: "同一交易有两个价值可选时，选择记录较低的金额。" },
+      { ch: "CH 1", en: "Materiality principle", zh: "重要性原则", def: "记录重要数据，忽略对决策无重大影响的细微信息。" },
+      { ch: "CH 1", en: "Matching principle", zh: "配比原则", def: "确认收入的同时确认相关费用：“Let the expense follow the revenues.”" },
+      { ch: "CH 1", en: "Accrual basis", zh: "权责发生制", def: "收入在赚取时确认，费用在发生时确认（而非按现金收付时点）。" },
+      { ch: "CH 2", en: "Balance sheet", zh: "资产负债表", def: "唯一反映特定时点（at a point in time）资产、负债与所有者权益状况的报表。" },
+      { ch: "CH 2", en: "Income statement", zh: "利润表", def: "反映一定时期（over a period）收入、费用及净利润/亏损，用于评估盈利能力。" },
+      { ch: "CH 3", en: "Contra-asset account", zh: "资产备抵账户", def: "如累计折旧、坏账准备，用于抵减相关资产余额，正常余额在贷方（Credit）。" },
+      { ch: "CH 3", en: "Posting", zh: "过账", def: "将日记账（General Journal）中的分录信息转记至各个分类账账户（General Ledger）。" },
+      { ch: "CH 4", en: "Prepaid expense", zh: "预付费用", def: "现金支付在先、受益在后的资产，期末随效用消耗转为费用。" },
+      { ch: "CH 4", en: "Unearned revenue", zh: "递延收入 / 预收款", def: "先收款后提供服务形成的负债，期末随履约进度转为收入。" },
+      { ch: "CH 4", en: "Accrued expense", zh: "应计费用", def: "本期已发生但尚未支付且未记录的费用，期末借记费用、贷记应付负债。" },
+      { ch: "CH 5", en: "Perpetual inventory system", zh: "永续盘存制", def: "每次购销实时更新存货账户，销售时同时结转销货成本（COGS）。" },
+      { ch: "CH 5", en: "FOB shipping point", zh: "装运点交货", def: "所有权在装运点转移，在途商品归买方所有，运费由买方承担。" },
+      { ch: "CH 5", en: "FOB destination", zh: "目的地交货", def: "所有权在目的地转移，在途商品归卖方所有，运费由卖方计入 Delivery Expense。" },
+      { ch: "CH 5", en: "Sales Discounts Forfeited", zh: "客户放弃的销售折扣", def: "净价法下卖方在折扣期满仍未收到货款时贷记的科目，同时调增应收账款。" },
+      { ch: "CH 6", en: "FIFO / LIFO", zh: "先进先出 / 后进先出", def: "物价上涨时：FIFO 期末存货高、COGS 低；LIFO 期末存货低、COGS 高。" },
+      { ch: "CH 6", en: "Specific identification", zh: "个别计价法", def: "逐件追踪实际成本，最适合汽车、珠宝等高价值、低数量商品。" },
+      { ch: "CH 7", en: "Post-dated check", zh: "远期支票", def: "日期晚于报告日的支票，在票面日期前应列报为应收款项而非现金。" },
+      { ch: "CH 7", en: "Cash equivalents", zh: "现金等价物", def: "短期（3 个月）、高流动性、易变现且价值变动风险极小的投资。" },
+      { ch: "CH 7", en: "Net realizable value (NRV)", zh: "应收账款净额", def: "NRV = 应收账款 − 坏账准备。备抵法下核销坏账不改变 NRV。" },
+      { ch: "CH 8", en: "Lump-sum purchase", zh: "一揽子购置", def: "按所购各单项资产的公允价值比例分摊总买价。" },
+      { ch: "CH 8", en: "Commercial substance", zh: "商业实质", def: "非货币性资产交换导致未来现金流时间、风险或金额改变，应立即确认损益。" },
+      { ch: "CH 8", en: "Avoidable interest", zh: "可避免利息", def: "若不购建该资产本可避免的利息；资本化利息取可避免与实际利息中的较低者。" },
+      { ch: "CH 9", en: "Depletion expense", zh: "折耗费", def: "专门用于矿产资源等自然资源的成本分摊费用。" },
+      { ch: "CH 10", en: "Patent", zh: "专利权", def: "法定保护期 20 年，按法定寿命与有用寿命中较短者摊销。" },
+      { ch: "CH 10", en: "Goodwill", zh: "商誉", def: "仅在购买整个企业时确认，公式 P − (A − L)，禁自创、不摊销、减值不得转回。" },
+      { ch: "CH 10", en: "Cash-generating unit (CGU)", zh: "现金产出单元", def: "商誉至少每年必须基于其所属 CGU 进行减值测试。" }
+    ];
+
+    const MATCH_TERMS = [
+      { id: 1, term: "Going concern assumption", ans: "C" },
+      { id: 2, term: "Materiality principle", ans: "H" },
+      { id: 3, term: "Contra-asset account", ans: "F" },
+      { id: 4, term: "FOB shipping point", ans: "E" },
+      { id: 5, term: "Post-dated check", ans: "D" },
+      { id: 6, term: "Cash equivalents", ans: "A" },
+      { id: 7, term: "Commercial substance", ans: "J" },
+      { id: 8, term: "Depletion expense", ans: "G" },
+      { id: 9, term: "Specific identification", ans: "I" },
+      { id: 10, term: "Goodwill", ans: "B" }
+    ];
+    const MATCH_DEFS = [
+      ["A", "Short-term (three-month), highly liquid investments readily convertible to cash with insignificant risk of value changes."],
+      ["B", "Future economic benefits from assets acquired in a business combination that are not individually identified and separately recognized."],
+      ["C", "The assumption that a company will continue to operate in the near future unless substantial evidence to the contrary exists."],
+      ["D", "A check dated after the reporting date, generally reported as a receivable until the date shown on the check."],
+      ["E", "Ownership of merchandise transfers when goods leave the seller's premises; the buyer owns goods in transit and pays freight."],
+      ["F", "An account such as Accumulated Depreciation that reduces the balance of a related asset account and carries a normal credit balance."],
+      ["G", "The cost allocation process applied to mineral resources such as mineral deposits."],
+      ["H", "Accountants should record important data and leave out insignificant information."],
+      ["I", "An inventory cost flow method that assigns the actual cost of specific units sold, best suited for expensive, low-volume goods."],
+      ["J", "Present in a non-monetary asset exchange if the entity's future cash flows (timing, risk, or amount) are expected to change."]
+    ];
+
+    const MCQS = [
+      { q: "1. An owner pays his personal apartment rent using his own bank account and does NOT record it in the business's books. Which accounting assumption supports this?", opts: ["Going concern", "Accounting entity", "Measuring unit", "Accounting period"], ans: 1, exp: "Accounting entity（会计主体假设）：企业财务活动与业主个人交易须严格分开记录。" },
+      { q: "2. Which principle states \"Let the expense follow the revenues\"?", opts: ["Conservatism principle", "Cost principle", "Matching principle", "Consistency principle"], ans: 2, exp: "Matching principle（配比原则）：确认收入的同时确认所有相关费用。" },
+      { q: "3. Which financial statement reports a company's financial position AT A POINT IN TIME?", opts: ["Income statement", "Statement of owner's equity", "Balance sheet", "Statement of cash flows"], ans: 2, exp: "Balance sheet（资产负债表）是唯一时点报表；其余三张均为时期报表（over a period）。" },
+      { q: "4. Which of the following accounts carries a NORMAL CREDIT BALANCE?", opts: ["Owner's Withdrawals", "Prepaid Insurance", "Salaries Expense", "Accumulated Depreciation"], ans: 3, exp: "Accumulated Depreciation 为资产备抵账户（contra-asset），正常余额在贷方（Credit）。" },
+      { q: "5. Adjusting entries at period-end (deferrals and accruals) typically involve:", opts: ["Two balance sheet accounts, including Cash", "One balance sheet account and one income statement account, never Cash", "Two income statement accounts, including Cash", "Only Cash and Owner's Capital"], ans: 1, exp: "四类期末调整分录均涉及一个资产负债表账户和一个利润表账户，且均不涉及现金。" },
+      { q: "6. An adjusted trial balance where debits equal credits CANNOT detect which error?", opts: ["A debit posted twice while the credit was posted once", "An entire transaction completely omitted from the journal", "Different amounts recorded on debit and credit sides", "A debit balance listed in the credit column"], ans: 1, exp: "试算平衡无法发现整笔漏记或借贷双方同时记错科目的差错。" },
+      { q: "7. Under a PERIODIC inventory system, when merchandise is purchased on account, the buyer debits:", opts: ["Merchandise Inventory", "Cost of Goods Sold", "Purchases", "Accounts Payable"], ans: 2, exp: "定期盘存制下购货借记临时账户 Purchases；永续盘存制才借记 Merchandise Inventory。" },
+      { q: "8. Under FOB destination, goods in transit belong to the ______, and freight is recorded by the seller as ______.", opts: ["buyer; Merchandise Inventory", "buyer; Delivery Expense", "seller; Delivery Expense", "seller; Freight-In"], ans: 2, exp: "目的地交货：所有权在目的地转移，在途商品归卖方，卖方承担运费并记为 Delivery Expense。" },
+      { q: "9. During a period of RISING purchase prices, which method generally yields the HIGHEST ending inventory and LOWEST COGS?", opts: ["LIFO", "FIFO", "Weighted average", "Specific identification"], ans: 1, exp: "物价持续上涨时，FIFO 将较低的早期成本计入 COGS，最新高成本留在期末存货。" },
+      { q: "10. Under the allowance method, writing off an uncollectible account receivable:", opts: ["Decreases NRV and increases Bad Debt Expense", "Increases Allowance and decreases Accounts Receivable", "Has no effect on NRV of accounts receivable", "Increases total assets"], ans: 2, exp: "核销分录 Dr Allowance / Cr A/R 使应收账款与备抵账户同额减少，NRV 净额不变。" },
+      { q: "11. Which expenditure for acquiring new equipment should be EXPENSED rather than capitalized?", opts: ["Freight and transit insurance", "Assembly and installation costs", "Trial run costs before use", "Employee training costs"], ans: 3, exp: "员工培训费（employee training costs）属于当期费用，其余三项应资本化计入设备成本。" },
+      { q: "12. How much interest cost should be capitalized during construction of a qualifying asset?", opts: ["All actual interest on all company debt", "Avoidable interest only, even if above actual", "The lesser of avoidable interest or actual interest", "Interest paid after completion"], ans: 2, exp: "资本化金额取可避免利息（avoidable interest）与实际利息（actual interest）中的较低者。" },
+      { q: "13. Which statement about double declining-balance (DDB) depreciation is TRUE?", opts: ["Subtract salvage before multiplying rate in Year 1", "Rate is twice SL rate, and cannot depreciate below salvage value", "Charges the same depreciation each full year", "Land improvements cannot use DDB"], ans: 1, exp: "DDB 折旧率 = 2 × 直线法折旧率，期初不扣残值，但最终账面价值不得低于残值。" },
+      { q: "14. Under IAS 38, purchased patent costs should be amortized over:", opts: ["20 years in all cases", "Useful life or legal life, whichever is longer", "Useful life or legal life, whichever is shorter", "Indefinite life with no amortization"], ans: 2, exp: "专利权按法定寿命（20 年）与有用寿命中较短者（whichever is shorter）摊销。" },
+      { q: "15. Under IAS 36, which statement about goodwill impairment is TRUE?", opts: ["Amortized over 20 years instead of impairment testing", "Tested at least annually by CGU; reversal is NOT allowed", "Internally created goodwill can be capitalized", "Impairment losses may be reversed next year"], ans: 1, exp: "商誉不摊销，至少每年基于 CGU 测试减值，且减值损失严禁转回。" }
+    ];
+
+    const TFS = [
+      { q: "1. Under the cash basis, revenue is recognized when earned and expenses when incurred.", ans: "F", exp: "错。题干是权责发生制（accrual basis）；收付实现制按现金实际收付确认。" },
+      { q: "2. A sales allowance means the customer keeps the goods with a price reduction, so the seller does NOT restore inventory.", ans: "T", exp: "对。折让只调价、不退货，卖方无须恢复存货。" },
+      { q: "3. Under perpetual and periodic systems, LIFO always yields identical COGS and ending inventory.", ans: "F", exp: "错。通常相同的是 FIFO；LIFO 可能因购销时点不同产生差异。" },
+      { q: "4. Restricted cash for retiring long-term debt should be combined with regular cash on the balance sheet.", ans: "F", exp: "错。受限现金必须与普通现金分开列报（segregated）。" },
+      { q: "5. The percentage-of-sales approach ignores the existing Allowance balance when computing Bad Debt Expense.", ans: "T", exp: "对。销售百分比法（利润表法）直接按赊销额 × 坏账率计提。" },
+      { q: "6. Proceeds from selling salvage materials from demolishing an old building should be ADDED to land cost.", ans: "F", exp: "错。应从拆除成本中扣除（deduct），仅将净成本计入土地成本。" },
+      { q: "7. Before disposing of a fixed asset during the year, depreciation must be recorded up to the disposal date.", ans: "T", exp: "对。处置前须先补提截至处置日的折旧。" },
+      { q: "8. Research costs must be expensed as incurred, while development costs capitalize once all six IAS 38 criteria are met.", ans: "T", exp: "对。这是 IAS 38 关于内部无形资产研发支出的核心规定。" },
+      { q: "9. Indefinite-life intangible assets are not amortized and must be tested for impairment at least annually.", ans: "T", exp: "对。不确定使用寿命无形资产不摊销，至少每年减值测试。" },
+      { q: "10. When a non-monetary exchange has commercial substance, gains or losses are deferred until resale.", ans: "F", exp: "错。具有商业实质的非货币性资产交换，损益应立即确认（recognize immediately）。" }
+    ];
+
+    const PROBLEMS = [
+      {
+        id: "p1", title: "Problem 1 · Accounting Equation & Adjusting Entries", pts: 8,
+        prompt: `(a) 2026 年初权益 $50,000，年内投入现金 $20,000，服务收入 $85,000，费用 $52,000，业主提款 $15,000。求 Net Income 与 Ending Equity。（2 分）<br/>
+                 (b) 编制 2026-12-31 期末调整分录（6 分）：<br/>
+                 ① Prepaid Insurance 期初 $2,400，年内新付 $6,000，期末未耗用 $3,200。<br/>
+                 ② 9月1日预收 $12,000 对应 6 次等额咨询服务（已贷记 Unearned Service Revenue），年末完成 4 次。<br/>
+                 ③ 12 月下旬已发生但未付未记的工资 $3,500。`,
+        ans: `(a) Net Income = 85,000 − 52,000 = $33,000
+    Ending Equity = 50,000 + 20,000 + 33,000 − 15,000 = $88,000
+
+(b) ① Expired = 2,400 + 6,000 − 3,200 = $5,200
+       Dr Insurance Expense               5,200
+           Cr Prepaid Insurance               5,200
+    ② Earned = (12,000 ÷ 6) × 4 = $8,000
+       Dr Unearned Service Revenue        8,000
+           Cr Service Revenue                 8,000
+    ③ Dr Salaries Expense                 3,500
+           Cr Salaries Payable                3,500`
+      },
+      {
+        id: "p2", title: "Problem 2 · Merchandising: Gross Method vs Net Method", pts: 10,
+        prompt: `3月1日 Alpha（卖方）赊销给 Beta（买方）$10,000（卖方成本 $6,000），条款 <strong>2/10, n/30, FOB shipping point</strong>，永续盘存制。3月2日 Beta 付运费 $300；3月4日退回无瑕疵商品 $1,000（卖方成本 $600）；Case A: 3月11日付款；Case B: 3月25日付款。<br/>
+                 要求：(1) <strong>Beta（买方）总价法</strong> 3/1、3/2、3/4、3/11、3/25 分录（5 分）；<br/>
+                 (2) <strong>净价法</strong>下 Beta 3/1、3/4、3/25 分录，以及 Alpha（卖方）折扣期满未收款与 3/25 收款分录（5 分）。`,
+        ans: `(1) Beta (Buyer) — Gross Method（总价法，各 1 分）:
+    Mar 1:  Dr Merchandise Inventory        10,000 / Cr Accounts Payable      10,000
+    Mar 2:  Dr Merchandise Inventory           300 / Cr Cash                     300
+    Mar 4:  Dr Accounts Payable              1,000 / Cr Merchandise Inventory  1,000
+    Mar 11: Dr Accounts Payable              9,000 / Cr Cash 8,820, Inventory    180
+            （折扣 = (10,000−1,000) × 2% = $180，运费不计入折扣基数）
+    Mar 25: Dr Accounts Payable              9,000 / Cr Cash                   9,000
+
+(2) Net Method（净价法，净额 9,800；退回净额 980；失效/丧失折扣 180，各 1 分）:
+    Beta Mar 1:   Dr Merchandise Inventory   9,800 / Cr Accounts Payable       9,800
+    Beta Mar 4:   Dr Accounts Payable          980 / Cr Merchandise Inventory    980
+    Beta Mar 25:  Dr Accounts Payable 8,820, Discounts Lost 180 / Cr Cash      9,000
+    Alpha 期满:   Dr Accounts Receivable       180 / Cr Sales Discounts Forfeited 180
+    Alpha Mar 25: Dr Cash                    9,000 / Cr Accounts Receivable    9,000`
+      },
+      {
+        id: "p3", title: "Problem 3 · Inventory Cost Flow (Periodic)", pts: 6,
+        prompt: `定期盘存制下：期初 100 件 @ $10；10/10 购入 200 件 @ $12；10/22 购入 200 件 @ $15；期末实盘 <strong>160 件</strong>。<br/>
+                 分别计算 <strong>FIFO</strong>、<strong>LIFO</strong>、<strong>Weighted Average</strong> 下的期末存货与 COGS。`,
+        ans: `可供销售 = 500 units, COGAFS = 1,000 + 2,400 + 3,000 = $6,400（已售 340 units）
+
+1. FIFO（2 分）:
+   Ending = 160 × $15 = $2,400  |  COGS = 6,400 − 2,400 = $4,000
+2. LIFO（2 分）:
+   Ending = 100 × $10 + 60 × $12 = $1,720  |  COGS = 6,400 − 1,720 = $4,680
+3. Weighted Average（2 分）:
+   单位平均 = 6,400 ÷ 500 = $12.80
+   Ending = 160 × $12.80 = $2,048  |  COGS = 340 × $12.80 = $4,352`
+      },
+      {
+        id: "p4", title: "Problem 4 · Receivables, Bad Debts & Notes", pts: 8,
+        prompt: `(a) 期末 A/R $200,000，账龄：0–30天 $120,000 (1%)；31–60天 $50,000 (4%)；>60天 $30,000 (15%)。求应有坏账准备余额与 NRV，并分别编制调整前 ①贷方 $1,500 ②借方 $800 ③贷方 $8,200 时的分录（5 分）。<br/>
+                 (b) 编制收回已核销 $1,200 应收账款的<strong>两步分录</strong>（2 分）。<br/>
+                 (c) 计算本金 $30,000、年利率 6%、90 天票据的单利（按 360 天/年）（1 分）。`,
+        ans: `(a) Required Allowance = 1,200 + 2,000 + 4,500 = $7,700 | NRV = $192,300
+    ① 调整前贷方 $1,500 → 补提 $6,200：Dr Bad Debt Exp 6,200 / Cr Allowance 6,200
+    ② 调整前借方 $800  → 补提 $8,500：Dr Bad Debt Exp 8,500 / Cr Allowance 8,500
+    ③ 调整前贷方 $8,200 → 冲回 $500： Dr Allowance 500 / Cr Bad Debt Exp 500
+
+(b) ① Dr Accounts Receivable 1,200 / Cr Allowance for Doubtful Accounts 1,200
+    ② Dr Cash                1,200 / Cr Accounts Receivable             1,200
+
+(c) Simple Interest = 30,000 × 6% × (90 ÷ 360) = $450`
+      },
+      {
+        id: "p5", title: "Problem 5 · PP&E Cost, Depreciation & Goodwill", pts: 8,
+        prompt: `(a) ① 买地 $200,000，法律产权费 $6,000，整平 $10,000，拆旧房 $18,000，卖残料收入 $4,000，建硬化停车场 $25,000。求 Land 与 Land Improvements 成本（1.5 分）。② 一揽子 $180,000 购土地（公允 $120,000）与厂房（公允 $80,000），分配成本（1 分）。<br/>
+                 (b) 机器成本 $65,000，残值 $5,000，5 年，总产量 20,000 件，第 1 年实产 5,500 件。求：①直线法 Y1；②年数总和法 Y1/Y2；③双倍余额递减法 Y1/Y2；④工作量法 Y1（3.5 分）。<br/>
+                 (c) ① 以 $1,000,000 收购目标公司（可辨认资产公允 $1,250,000，负债公允 $450,000），求商誉（1 分）。② 专利成本 $120,000（法定 20 年/有用 12 年/残值 0）求年摊销额；CGU 账面 $150,000、可收回 $115,000，求减值损失（1 分）。`,
+        ans: `(a) ① Land = 200,000 + 6,000 + 10,000 + (18,000 − 4,000) = $230,000
+       Land Improvements = $25,000（硬化停车场单独计提折旧）
+    ② Land = 180,000 × (120/200) = $108,000 | Building = 180,000 × (80/200) = $72,000
+
+(b) Depreciable = 65,000 − 5,000 = $60,000
+    ① SL Y1 = 60,000 ÷ 5 = $12,000
+    ② SYD (分母15): Y1 = 60,000×5/15 = $20,000 | Y2 = 60,000×4/15 = $16,000
+    ③ DDB (40%):    Y1 = 65,000×40% = $26,000  | Y2 = 39,000×40% = $15,600
+    ④ Activity Y1 = (60,000 ÷ 20,000) × 5,500 = $16,500
+
+(c) ① Goodwill = 1,000,000 − (1,250,000 − 450,000) = $200,000
+    ② Patent annual amortization = 120,000 ÷ 12 = $10,000（按较短年限）
+       Impairment loss = 150,000 − 115,000 = $35,000（商誉减值不得转回）`
+      }
+    ];
+
+    const SHORT_ANSWERS = [
+      {
+        id: "sa1", title: "Short Answer 1 · IAS 38 Paragraph 57 (5 分)",
+        prompt: "List all SIX criteria under IAS 38 paragraph 57 required before development costs can be capitalized.（中英文均可）",
+        ans: `1. Technical feasibility（技术可行性）
+2. Intention to complete（完成意图）
+3. Ability to use or sell（使用或出售的能力）
+4. Future economic benefits（未来经济利益很可能流入）
+5. Adequate resources（充足的技术、财务及其他资源）
+6. Reliable measurement（归属于该资产的开发支出能可靠计量）`
+      },
+      {
+        id: "sa2", title: "Short Answer 2 · Accounts Receivable vs Notes Receivable (5 分)",
+        prompt: "Briefly compare Accounts Receivable and Notes Receivable in terms of promise, evidence, and collection.",
+        ans: `• Promise（付款承诺）：A/R is an oral promise to pay; N/R is a written promise to pay a certain sum on a specified future date.
+• Evidence（凭据）：A/R is evidenced by a sales invoice and credit terms; N/R is evidenced by a formal promissory note signed by the maker.
+• Collection（收款）：A/R credits Accounts Receivable directly; N/R credits Notes Receivable for the principal and records interest separately.`
+      }
+    ];
+
+    /* ============================================================
+       STATE & PERSISTENCE
+    ============================================================ */
+    const STORE_KEY = "acc_english_study_v1";
+    const defaultState = {
+      theme: "light",
+      masteredChapters: [],
+      masteredCards: [],
+      matchAns: {},
+      mcqAns: {},
+      tfAns: {},
+      scratch: {},
+      selfScores: {},
+      graded: false,
+      tpMcqAns: {},
+      tpTfAns: {},
+      tpTransNote: {},
+      tpGraded: false
+    };
+    let state = Object.assign({}, defaultState, (() => {
+      try { return JSON.parse(localStorage.getItem(STORE_KEY)) || {}; }
+      catch { return {}; }
+    })());
+    const save = () => { try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch {} };
+
+    /* ============================================================
+       THEME & TABS
+    ============================================================ */
+    function applyTheme() {
+      document.documentElement.setAttribute("data-theme", state.theme);
+      document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️ 浅色" : "🌙 深色";
+    }
+    document.getElementById("themeBtn").addEventListener("click", () => {
+      state.theme = state.theme === "dark" ? "light" : "dark";
+      applyTheme(); save();
+    });
+    applyTheme();
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById("tab-" + btn.dataset.tab).classList.add("active");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+
+    /* ============================================================
+       TAB 1: NOTES RENDER
+    ============================================================ */
+    const pillsEl = document.getElementById("chapterPills");
+    const chaptersEl = document.getElementById("chaptersContainer");
+
+    function updateProgressUI() {
+      const done = state.masteredChapters.length;
+      document.getElementById("masteryText").textContent = `${done}/10`;
+      document.getElementById("masteryBar").style.width = `${done * 10}%`;
+      document.getElementById("statCards").textContent = `${state.masteredCards.length} / ${FLASHCARDS.length}`;
+    }
+
+    function renderNotes(filter = "", activeCh = "all") {
+      pillsEl.innerHTML = `<button class="pill ${activeCh === "all" ? "active" : ""}" data-ch="all">全部章节</button>` +
+        CHAPTERS.map(c => `<button class="pill ${activeCh === c.id ? "active" : ""}" data-ch="${c.id}">${c.num} ${c.zh}</button>`).join("");
+      pillsEl.querySelectorAll(".pill").forEach(p => p.addEventListener("click", () => renderNotes(document.getElementById("noteSearch").value, p.dataset.ch)));
+
+      const kw = filter.trim().toLowerCase();
+      chaptersEl.innerHTML = "";
+      CHAPTERS.forEach((c, idx) => {
+        if (activeCh !== "all" && c.id !== activeCh) return;
+        const plain = (c.title + c.zh + c.html).replace(/<[^>]+>/g, " ").toLowerCase();
+        if (kw && !plain.includes(kw)) return;
+        const mastered = state.masteredChapters.includes(c.id);
+        const card = document.createElement("div");
+        card.className = `chapter-card ${(kw || activeCh !== "all" || idx < 2) ? "open" : ""} ${mastered ? "mastered" : ""}`;
+        card.innerHTML = `
+          <div class="chapter-head">
+            <div class="chapter-meta">
+              <span class="ch-num">${c.num}</span>
+              <div>
+                <div class="ch-title">${c.zh} · ${c.title}</div>
+                <div class="ch-sub">讲义 ${c.pages}</div>
+              </div>
+            </div>
+            <div class="chapter-controls">
+              <button class="btn btn-sm ${mastered ? "btn-success" : ""}" data-master="${c.id}">${mastered ? "✓ 已掌握" : "标记掌握"}</button>
+              <span class="chevron">▼</span>
+            </div>
+          </div>
+          <div class="chapter-body">${c.html}</div>
+        `;
+        card.querySelector(".chapter-head").addEventListener("click", e => {
+          if (e.target.closest("button[data-master]")) return;
+          card.classList.toggle("open");
+        });
+        card.querySelector("button[data-master]").addEventListener("click", () => {
+          const pos = state.masteredChapters.indexOf(c.id);
+          if (pos >= 0) state.masteredChapters.splice(pos, 1);
+          else state.masteredChapters.push(c.id);
+          save(); updateProgressUI();
+          renderNotes(document.getElementById("noteSearch").value, activeCh);
+        });
+        chaptersEl.appendChild(card);
+      });
+      if (!chaptersEl.children.length) {
+        chaptersEl.innerHTML = `<div class="card" style="text-align:center;color:var(--text-subtle);">未找到匹配 “${filter}” 的章节内容</div>`;
+      }
+    }
+
+    document.getElementById("noteSearch").addEventListener("input", e => renderNotes(e.target.value, "all"));
+    document.getElementById("expandAllBtn").addEventListener("click", () => document.querySelectorAll(".chapter-card").forEach(c => c.classList.add("open")));
+    document.getElementById("collapseAllBtn").addEventListener("click", () => document.querySelectorAll(".chapter-card").forEach(c => c.classList.remove("open")));
+
+    document.getElementById("trapList").innerHTML = TRAPS.map((t, i) =>
+      `<div class="trap-item"><div class="trap-idx">${i + 1}</div><div>${t}</div></div>`
+    ).join("");
+
+    renderNotes();
+
+    /* ============================================================
+       TAB 2: FORMULAS, GROSS/NET SWITCHER & DEPRECIATION CALC
+    ============================================================ */
+    function renderGrossNet(role = "buyer") {
+      const rows = GROSS_NET_DATA[role];
+      document.getElementById("grossNetTable").innerHTML = `
+        <table>
+          <thead><tr><th>业务（${role === "buyer" ? "买方" : "卖方"}）</th><th>Gross Method（总价法）</th><th>Net Method（净价法）</th></tr></thead>
+          <tbody>${rows.map(r => `<tr><td><strong>${r[0]}</strong></td><td style="font-family:var(--mono);font-size:12.5px;">${r[1]}</td><td style="font-family:var(--mono);font-size:12.5px;">${r[2]}</td></tr>`).join("")}</tbody>
+        </table>`;
+    }
+    document.querySelectorAll("#methodRoleSeg button").forEach(b => {
+      b.addEventListener("click", () => {
+        document.querySelectorAll("#methodRoleSeg button").forEach(x => x.classList.remove("active"));
+        b.classList.add("active");
+        renderGrossNet(b.dataset.role);
+      });
+    });
+    renderGrossNet("buyer");
+
+    function fmt(n) { return "$" + Number(n).toLocaleString("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 2 }); }
+    function updateDepCalc() {
+      const cost = Math.max(0, +document.getElementById("dcCost").value || 0);
+      const salvage = Math.max(0, Math.min(cost, +document.getElementById("dcSalvage").value || 0));
+      const life = Math.max(1, Math.min(30, Math.round(+document.getElementById("dcLife").value || 1)));
+      const totalU = Math.max(1, +document.getElementById("dcTotalUnits").value || 1);
+      const actU = Math.max(0, +document.getElementById("dcActualUnits").value || 0);
+      const depBase = cost - salvage;
+      const sl = depBase / life;
+      const sydDenom = life * (life + 1) / 2;
+      const ddbRate = Math.min(1, 2 / life);
+      const act = (depBase / totalU) * actU;
+
+      let bv = cost;
+      let rows = "";
+      for (let y = 1; y <= life; y++) {
+        const syd = depBase * (life - y + 1) / sydDenom;
+        const ddb = Math.min(bv * ddbRate, Math.max(0, bv - salvage));
+        bv -= ddb;
+        rows += `<tr>
+          <td><strong>Year ${y}</strong></td>
+          <td style="font-family:var(--mono);">${fmt(sl)}</td>
+          <td style="font-family:var(--mono);">${fmt(syd)}</td>
+          <td style="font-family:var(--mono);">${fmt(ddb)}</td>
+          <td style="font-family:var(--mono);color:var(--text-subtle);">${fmt(bv)}</td>
+        </tr>`;
+      }
+      document.getElementById("depResultWrap").innerHTML = `
+        <table>
+          <thead><tr><th>年度</th><th>直线法 (SL)</th><th>年数总和法 (SYD)</th><th>双倍余额递减 (DDB)</th><th>DDB 年末账面价值</th></tr></thead>
+          <tbody>${rows}</tbody>
+        </table>
+        <div style="padding:10px 12px;background:var(--surface-2);border-top:1px solid var(--border);font-size:13px;">
+          应计折旧额 = <code>${fmt(depBase)}</code> ｜ SYD 分母 = <code>${sydDenom}</code> ｜ DDB 折旧率 = <code>${(ddbRate * 100).toFixed(1)}%</code> ｜ <strong>工作量法本期折旧</strong> = <code>${fmt(act)}</code>（${fmt(depBase / totalU)}/件 × ${actU} 件）
+        </div>`;
+    }
+    ["dcCost", "dcSalvage", "dcLife", "dcTotalUnits", "dcActualUnits"].forEach(id =>
+      document.getElementById(id).addEventListener("input", updateDepCalc)
+    );
+    updateDepCalc();
+
+    function renderFormulas(q = "") {
+      const kw = q.trim().toLowerCase();
+      const list = FORMULAS.filter(f => !kw || (f.ch + f.en + f.zh).toLowerCase().includes(kw));
+      document.getElementById("formulaGrid").innerHTML = list.map(f => `
+        <div class="formula-card">
+          <div class="formula-ch">${f.ch}</div>
+          <div class="formula-en">${f.en}</div>
+          <div class="formula-zh">${f.zh}</div>
+        </div>`).join("");
+    }
+    document.getElementById("formulaSearch").addEventListener("input", e => renderFormulas(e.target.value));
+    renderFormulas();
+
+    /* ============================================================
+       TAB 3: FLASHCARDS
+    ============================================================ */
+    let fcDeck = FLASHCARDS.map((_, i) => i);
+    let fcPos = 0;
+
+    function rebuildDeck(shuffle = false) {
+      const mode = document.getElementById("fcFilter").value;
+      fcDeck = FLASHCARDS.map((_, i) => i).filter(i => mode !== "unmastered" || !state.masteredCards.includes(i));
+      if (shuffle) {
+        for (let i = fcDeck.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [fcDeck[i], fcDeck[j]] = [fcDeck[j], fcDeck[i]];
+        }
+      }
+      fcPos = 0;
+      renderCard();
+    }
+
+    function renderCard() {
+      const cardEl = document.getElementById("fcCard");
+      cardEl.classList.remove("flipped");
+      document.getElementById("fcMastered").textContent = state.masteredCards.length;
+      if (!fcDeck.length) {
+        document.getElementById("fcIdx").textContent = 0;
+        document.getElementById("fcTotal").textContent = 0;
+        document.getElementById("fcTerm").textContent = "🎉 全部术语已掌握！";
+        document.getElementById("fcZh").textContent = "干得漂亮";
+        document.getElementById("fcDef").textContent = "可切换至「全部章节」重新复习或点击重置。";
+        document.getElementById("fcState").textContent = "";
+        return;
+      }
+      if (fcPos >= fcDeck.length) fcPos = 0;
+      if (fcPos < 0) fcPos = fcDeck.length - 1;
+      const idx = fcDeck[fcPos];
+      const item = FLASHCARDS[idx];
+      const isMastered = state.masteredCards.includes(idx);
+      document.getElementById("fcIdx").textContent = fcPos + 1;
+      document.getElementById("fcTotal").textContent = fcDeck.length;
+      document.getElementById("fcChapter").textContent = item.ch;
+      document.getElementById("fcChapterB").textContent = item.ch;
+      document.getElementById("fcTerm").textContent = item.en;
+      document.getElementById("fcZh").textContent = item.zh;
+      document.getElementById("fcDef").textContent = item.def;
+      document.getElementById("fcState").textContent = isMastered ? "✓ 已掌握" : "待巩固";
+    }
+
+    document.getElementById("fcCard").addEventListener("click", () => document.getElementById("fcCard").classList.toggle("flipped"));
+    document.getElementById("fcPrev").addEventListener("click", () => { fcPos--; renderCard(); });
+    document.getElementById("fcNext").addEventListener("click", () => { fcPos++; renderCard(); });
+    document.getElementById("fcFilter").addEventListener("change", () => rebuildDeck(false));
+    document.getElementById("fcShuffle").addEventListener("click", () => rebuildDeck(true));
+    document.getElementById("fcReset").addEventListener("click", () => { state.masteredCards = []; save(); updateProgressUI(); rebuildDeck(false); });
+    document.getElementById("fcMasterBtn").addEventListener("click", () => {
+      if (!fcDeck.length) return;
+      const idx = fcDeck[fcPos];
+      if (!state.masteredCards.includes(idx)) state.masteredCards.push(idx);
+      save(); updateProgressUI(); fcPos++; renderCard();
+    });
+    document.getElementById("fcReviewBtn").addEventListener("click", () => {
+      if (!fcDeck.length) return;
+      const idx = fcDeck[fcPos];
+      state.masteredCards = state.masteredCards.filter(x => x !== idx);
+      save(); updateProgressUI(); fcPos++; renderCard();
+    });
+    document.addEventListener("keydown", e => {
+      if (!document.getElementById("tab-cards").classList.contains("active")) return;
+      if (["INPUT", "TEXTAREA", "SELECT"].includes(e.target.tagName)) return;
+      if (e.code === "Space") { e.preventDefault(); document.getElementById("fcCard").classList.toggle("flipped"); }
+      if (e.code === "ArrowRight") { fcPos++; renderCard(); }
+      if (e.code === "ArrowLeft") { fcPos--; renderCard(); }
+    });
+    renderCard();
+
+    /* ============================================================
+       TAB 4: OFFICIAL-BLUEPRINT MOCK EXAMS (2 FULL PAPERS: 30 Q / 100 PTS / 120 MIN)
+    ============================================================ */
+    const EXAM_PAPERS = {
+      A: {
+        name: "押题卷 A（基础全覆盖）",
+        trans: [
+          {
+            id: "a_t1",
+            en: "Under the going concern assumption, accountants assume that a business will continue operating in the foreseeable future. Therefore, assets are normally recorded based on their historical cost rather than liquidation value.",
+            zh: "在持续经营假设下，会计人员假定企业将在可预见的未来继续经营。因此，资产通常按历史成本而非清算价值记录。",
+            terms: "going concern assumption 持续经营假设｜historical cost 历史成本｜liquidation value 清算价值"
+          },
+          {
+            id: "a_t2",
+            en: "Accrual accounting recognizes revenues when they are earned and expenses when they are incurred, regardless of when cash is received or paid. This approach improves the matching between revenues and expenses.",
+            zh: "权责发生制会计在收入赚取时确认收入，在费用发生时确认费用，而不论现金何时收到或支付。这种方法改善了收入与费用之间的配比。",
+            terms: "accrual accounting 权责发生制会计｜matching 配比"
+          },
+          {
+            id: "a_t3",
+            en: "Unearned revenue represents cash received before goods or services are provided to customers. Because the company still has an obligation to perform in the future, unearned revenue is reported as a liability.",
+            zh: "预收收入（递延收入）是指在向客户提供商品或服务之前收到的现金。由于企业在未来仍承担履约义务，因此预收收入列报为一项负债。",
+            terms: "unearned revenue 预收收入/递延收入｜obligation to perform 履约义务｜liability 负债"
+          },
+          {
+            id: "a_t4",
+            en: "A perpetual inventory system continuously updates inventory records after every purchase and sale transaction. As a result, companies can determine inventory balances and cost of goods sold at any time.",
+            zh: "永续盘存制在每笔购销交易后持续更新存货记录。因此，企业可以随时确定存货余额和销货成本。",
+            terms: "perpetual inventory system 永续盘存制｜cost of goods sold 销货成本"
+          },
+          {
+            id: "a_t5",
+            en: "Patents with limited useful lives should be amortized systematically over the periods benefited. However, intangible assets with indefinite useful lives are not amortized but tested periodically for impairment.",
+            zh: "使用寿命有限的专利权应当在其受益期间内系统摊销。然而，使用寿命不确定的无形资产不予摊销，而是定期进行减值测试。",
+            terms: "patents 专利权｜amortized 摊销｜indefinite useful lives 不确定使用寿命｜impairment 减值"
+          }
+        ],
+        mcqs: [
+          { q: "1. Which financial statement reports a company's financial position AT A SPECIFIC DATE (point in time)?", opts: ["Income Statement", "Statement of Changes in Equity", "Balance Sheet", "Statement of Cash Flows"], ans: 2, exp: "Balance Sheet（资产负债表）反映特定时点（at a specific date / point in time）的资产、负债和权益；其余三表均为时期报表。" },
+          { q: "2. Which accounting assumption divides a business's operations into monthly, quarterly, and annual periods and forms the basis for adjusting entries?", opts: ["Going concern", "Business entity", "Time period (Accounting period)", "Money measurement"], ans: 2, exp: "会计分期假设（Time period / Accounting period）是期末调整分录的基础。" },
+          { q: "3. Which of the following accounts carries a NORMAL CREDIT BALANCE?", opts: ["Prepaid Rent", "Supplies Expense", "Owner's Withdrawals", "Accumulated Depreciation"], ans: 3, exp: "Accumulated Depreciation 为资产备抵账户（contra-asset），正常余额在贷方。" },
+          { q: "4. Under a double-entry system, an adjusted trial balance CANNOT detect which of the following errors?", opts: ["A debit posted twice while the credit was posted once", "An entire transaction completely omitted from the journal", "A debit balance mistakenly entered in the credit column", "Different amounts recorded on debit and credit sides"], ans: 1, exp: "试算平衡无法发现整笔交易漏记或借贷双方同时记错科目的错误。" },
+          { q: "5. Under FOB destination, goods in transit belong to the ______, and transportation costs are recorded by the seller as ______.", opts: ["buyer; Inventory", "buyer; Delivery Expense", "seller; Delivery Expense", "seller; Freight-In"], ans: 2, exp: "目的地交货：所有权在目的地转移，在途商品归卖方，运费由卖方记入 Delivery Expense。" },
+          { q: "6. During a period of RISING purchase prices, which inventory costing method produces the HIGHEST ending inventory and LOWEST COGS?", opts: ["LIFO", "FIFO", "Weighted average", "Specific identification"], ans: 1, exp: "物价上涨时 FIFO 将早期较低成本先转入 COGS，最新较高成本留在期末存货。" },
+          { q: "7. Under the allowance method, writing off an uncollectible account receivable:", opts: ["Reduces net realizable value (NRV)", "Increases Bad Debt Expense", "Has no effect on NRV", "Increases total assets"], ans: 2, exp: "核销分录 Dr Allowance / Cr A/R 使两科目同额减少，NRV 不变。" },
+          { q: "8. A company purchases land and an old building that it plans to DEMOLISH IMMEDIATELY to build a new factory. The cost of the land and old building should be recorded:", opts: ["Entirely as Buildings", "Entirely as Land", "Entirely as Land Improvements", "As Maintenance Expense"], ans: 1, exp: "买地拟立即拆除旧房以建新厂时，土地与旧房买价全部计入 Land 成本。" },
+          { q: "9. Which expenditure related to acquiring new equipment should be EXPENSED immediately rather than capitalized?", opts: ["Freight and transit insurance", "Assembly and installation costs", "Trial run costs", "Employee training costs"], ans: 3, exp: "员工培训费属于当期费用，不计入设备初始资本化成本。" },
+          { q: "10. Under IAS 38 / IFRS, which statement about internally generated goodwill and development costs is TRUE?", opts: ["Internally generated goodwill is capitalized once profitable", "Research costs are capitalized after feasibility is shown", "Qualifying development costs meeting all six criteria are capitalized as intangible assets", "Goodwill impairment losses may be reversed when recoverable amount rises"], ans: 2, exp: "内部自创商誉不得确认；研究支出费用化；满足 IAS 38 六项条件的开发支出资本化；商誉减值不得转回。" }
+        ],
+        tfs: [
+          { q: "1. Under the business entity assumption, the owner's personal living expenses should not be recorded as business expenses.", ans: "T", exp: "对。会计主体假设要求企业与业主个人财务严格区分。" },
+          { q: "2. The four types of period-end adjusting entries (deferrals and accruals) never involve the Cash account.", ans: "T", exp: "对。四类期末调整分录均涉及一个资产负债表账户与一个利润表账户，不涉及现金。" },
+          { q: "3. Under the periodic inventory system, the buyer debits Inventory directly when purchasing merchandise on account.", ans: "F", exp: "错。定期盘存制购货借记 Purchases（临时账户）；永续盘存制才借记 Inventory。" },
+          { q: "4. A trade discount is offered primarily to encourage customers to pay invoices before the due date.", ans: "F", exp: "错。鼓励提前付款的是现金折扣（cash discount）；商业折扣用于减让目录价。" },
+          { q: "5. Under perpetual and periodic systems, FIFO usually produces the same COGS and ending inventory, while LIFO may differ.", ans: "T", exp: "对。FIFO 两种盘存制结果通常相同，LIFO 因购销时点不同可能产生差异。" },
+          { q: "6. A post-dated check received from a customer is generally reported as Cash immediately on the reporting date.", ans: "F", exp: "错。远期支票在票面日期前应列报为应收款项（receivable）。" },
+          { q: "7. Cash equivalents are short-term (three-month), highly liquid investments with insignificant risk of changes in value.", ans: "T", exp: "对。现金等价物的标准定义。" },
+          { q: "8. Land improvements such as paved parking lots and fences are depreciated over their useful lives, whereas Land is generally not depreciated.", ans: "T", exp: "对。土地通常不折旧，土地改良设施寿命有限需折旧。" },
+          { q: "9. Under double declining-balance (DDB) depreciation, salvage value is subtracted from cost in Year 1 before multiplying by the rate.", ans: "F", exp: "错。DDB 计算期初不先扣除残值，但最终账面价值不得折旧至残值以下。" },
+          { q: "10. Legal costs directly incurred to secure a purchased patent can generally be capitalized into the patent's cost.", ans: "T", exp: "对。为取得专利直接发生的法律费用计入专利成本。" }
+        ],
+        probs: [
+          {
+            id: "a_p1", title: "1. 日常经济业务（Daily Transactions）", pts: 8,
+            prompt: `Bright Consulting Co. began operations in May 2026. Record the journal entries for the following transactions, and compute <strong>Net Income</strong> and <strong>Ending Owner's Equity</strong> (round to 2 decimal places):<br/>
+                     • May 1: Owner invested <strong>$40,000</strong> cash and equipment with a fair value of <strong>$18,000</strong> (original cost to owner was $25,000).<br/>
+                     • May 4: Purchased office equipment on account for <strong>$6,000</strong>.<br/>
+                     • May 9: Performed consulting services for cash, <strong>$9,500</strong>.<br/>
+                     • May 14: Billed a client for consulting services performed on account, <strong>$12,500</strong>.<br/>
+                     • May 20: Collected <strong>$8,000</strong> cash from the client billed on May 14.<br/>
+                     • May 25: Paid May rent expense (<strong>$3,200</strong>) and salaries expense (<strong>$4,800</strong>) in cash.<br/>
+                     • May 31: Owner withdrew <strong>$2,500</strong> cash for personal use.`,
+            ans: `May 1:  Dr Cash                               40,000.00
+        Dr Equipment                          18,000.00   (⚠️ 按投入时公允价值入账!)
+            Cr Owner's Capital                    58,000.00
+May 4:  Dr Equipment                           6,000.00
+            Cr Accounts Payable                    6,000.00
+May 9:  Dr Cash                                9,500.00
+            Cr Service Revenue                     9,500.00
+May 14: Dr Accounts Receivable                12,500.00
+            Cr Service Revenue                    12,500.00
+May 20: Dr Cash                                8,000.00
+            Cr Accounts Receivable                 8,000.00
+May 25: Dr Rent Expense                        3,200.00
+        Dr Salaries Expense                    4,800.00
+            Cr Cash                                8,000.00
+May 31: Dr Owner's Withdrawals                 2,500.00
+            Cr Cash                                2,500.00
+
+• Net Income = (9,500 + 12,500) − (3,200 + 4,800) = 22,000.00 − 8,000.00 = $14,000.00
+• Ending Owner's Equity = 58,000.00 + 14,000.00 − 2,500.00 = $69,500.00
+  （验算：Assets = Cash 47,000 + A/R 4,500 + Equip 24,000 = $75,500；L+OE = 6,000 + 69,500 = $75,500）`
+          },
+          {
+            id: "a_p2", title: "2. 期末调整（Adjusting Entries）", pts: 8,
+            prompt: `Prepare the year-end adjusting entries on <strong>December 31, 2026</strong> for the four independent items below, and compute the <strong>total net effect on 2026 Net Income</strong>:<br/>
+                     (1) Prepaid Insurance had an opening balance of <strong>$1,800</strong>; new prepayments of <strong>$4,800</strong> were debited to Prepaid Insurance during the year; unexpired insurance at Dec 31 is <strong>$2,200</strong>.<br/>
+                     (2) On Oct 1, collected <strong>$15,000</strong> cash in advance for 5 equal-priced service sessions (credited to Unearned Service Revenue). By Dec 31, 3 sessions have been completed.<br/>
+                     (3) Employee salaries incurred in late December but unpaid and unrecorded total <strong>$4,200</strong>.<br/>
+                     (4) Services performed in December but unbilled and uncollected at Dec 31 total <strong>$3,600</strong>.`,
+            ans: `(1) Expired cost = 1,800 + 4,800 − 2,200 = $4,400.00
+    Dr Insurance Expense                       4,400.00
+        Cr Prepaid Insurance                       4,400.00
+
+(2) Earned revenue = (15,000 ÷ 5) × 3 = $9,000.00
+    Dr Unearned Service Revenue                9,000.00
+        Cr Service Revenue                         9,000.00
+
+(3) Accrued expense:
+    Dr Salaries Expense                        4,200.00
+        Cr Salaries Payable                        4,200.00
+
+(4) Accrued revenue:
+    Dr Accounts Receivable                     3,600.00
+        Cr Service Revenue                         3,600.00
+
+• Total effect on Net Income = +(9,000 + 3,600) − (4,400 + 4,200) = +$4,000.00（净利润净增加 $4,000.00）`
+          },
+          {
+            id: "a_p3", title: "3. 存货计价（Inventory Cost Flow — Periodic）", pts: 9,
+            prompt: `Star Trading Co. uses a <strong>periodic</strong> inventory system. January inventory data:<br/>
+                     • Jan 1 Beginning inventory: <strong>120 units @ $10.00</strong><br/>
+                     • Jan 12 Purchase 1: <strong>180 units @ $11.50</strong><br/>
+                     • Jan 24 Purchase 2: <strong>200 units @ $13.00</strong><br/>
+                     Physical count on Jan 31 shows <strong>150 units</strong> on hand.<br/>
+                     Compute <strong>Ending Inventory</strong> and <strong>Cost of Goods Sold (COGS)</strong> under (1) <strong>FIFO</strong>, (2) <strong>LIFO</strong>, and (3) <strong>Weighted Average</strong> (round to 2 decimal places).`,
+            ans: `总可供销售数量 = 120 + 180 + 200 = 500 units；已售 = 500 − 150 = 350 units
+COGAFS = 120×10.00 + 180×11.50 + 200×13.00 = 1,200.00 + 2,070.00 + 2,600.00 = $5,870.00
+
+(1) FIFO（3 分）：期末保留最新 150 units
+    Ending Inventory = 150 × $13.00 = $1,950.00
+    COGS = $5,870.00 − $1,950.00 = $3,920.00
+
+(2) LIFO（3 分）：期末保留最早 150 units（120 @ $10.00 + 30 @ $11.50）
+    Ending Inventory = $1,200.00 + $345.00 = $1,545.00
+    COGS = $5,870.00 − $1,545.00 = $4,325.00
+
+(3) Weighted Average（3 分）：
+    Unit cost = $5,870.00 ÷ 500 = $11.74/unit
+    Ending Inventory = 150 × $11.74 = $1,761.00
+    COGS = 350 × $11.74 = $4,109.00   （验算：1,761 + 4,109 = $5,870.00）`
+          },
+          {
+            id: "a_p4", title: "4. 商品购销（Merchandising — Gross & Net Method）", pts: 10,
+            prompt: `Both buyer and seller use the <strong>perpetual inventory system</strong>.<br/>
+                     • Oct 1: Buyer purchased merchandise on account for <strong>$20,000</strong>, terms <strong>2/10, n/30, FOB shipping point</strong>.<br/>
+                     • Oct 2: Buyer paid <strong>$450</strong> cash to the carrier for freight-in.<br/>
+                     • Oct 5: Buyer returned nondefective merchandise with an invoice price of <strong>$2,000</strong>.<br/>
+                     • Case A (Oct 11): Buyer paid the remaining balance within the discount period.<br/>
+                     • Case B (Oct 25): Buyer paid the remaining balance after the discount period.<br/>
+                     <strong>Required:</strong> (1) Record Buyer's entries for Oct 1, 2, 5, Case A (Oct 11), and Case B (Oct 25) under the <strong>Gross Method</strong> (5 分). (2) Record Buyer's entries for Oct 1, 5, Case A (Oct 11), and Case B (Oct 25) under the <strong>Net Method</strong> (5 分).`,
+            ans: `(1) Gross Method 总价法（买方，各 1 分）：
+    Oct 1:  Dr Merchandise Inventory          20,000.00 / Cr Accounts Payable      20,000.00
+    Oct 2:  Dr Merchandise Inventory             450.00 / Cr Cash                     450.00
+    Oct 5:  Dr Accounts Payable                2,000.00 / Cr Merchandise Inventory  2,000.00
+    Oct 11 (Case A, 折扣=(20,000−2,000)×2%=$360.00，运费不计入折扣基数):
+            Dr Accounts Payable               18,000.00
+                Cr Cash                       17,640.00
+                Cr Merchandise Inventory         360.00
+    Oct 25 (Case B):
+            Dr Accounts Payable               18,000.00 / Cr Cash                  18,000.00
+
+(2) Net Method 净价法（买方，净价=20,000×98%=$19,600.00；退回净额=2,000×98%=$1,960.00）：
+    Oct 1:  Dr Merchandise Inventory          19,600.00 / Cr Accounts Payable      19,600.00
+    Oct 5:  Dr Accounts Payable                1,960.00 / Cr Merchandise Inventory  1,960.00
+    Oct 11 (Case A):
+            Dr Accounts Payable               17,640.00 / Cr Cash                  17,640.00
+    Oct 25 (Case B):
+            Dr Accounts Payable               17,640.00
+            Dr Discounts Lost                    360.00
+                Cr Cash                       18,000.00`
+          },
+          {
+            id: "a_p5", title: "5. 固定资产（PP&E Cost & Depreciation Methods）", pts: 10,
+            prompt: `(1) A company bought land for <strong>$300,000</strong>, assumed delinquent real estate taxes of <strong>$12,000</strong> owed by the previous owner, paid legal/title fees of <strong>$8,000</strong>, demolished an old building on the site for <strong>$22,000</strong>, sold salvage materials for <strong>$5,000</strong>, and installed a fence and outdoor lighting for <strong>$30,000</strong>. Compute the capitalized cost of <strong>Land</strong> and <strong>Land Improvements</strong>. (4 分)<br/>
+                     (2) On Jan 1, Year 1, the company bought equipment for invoice price <strong>$80,000</strong>, plus freight <strong>$3,000</strong>, installation & trial runs <strong>$5,000</strong>, employee training <strong>$2,000</strong>, and routine maintenance <strong>$1,200</strong>. Estimated salvage value is <strong>$8,000</strong> and useful life is <strong>5 years</strong>. Compute capitalized Equipment cost and Year 1 & Year 2 depreciation under <strong>Straight-line</strong>, <strong>Sum-of-the-years'-digits</strong>, and <strong>Double declining-balance</strong> (retain 2 decimal places). (6 分)`,
+            ans: `(1) Land = 300,000 + 12,000 + 8,000 + (22,000 − 5,000) = $337,000.00（欠缴房产税与净拆除费均计入土地）
+    Land Improvements = $30,000.00（围栏与室外照明单独计提折旧）
+
+(2) Capitalized Equipment Cost = 80,000 + 3,000 + 5,000 = $88,000.00
+    （员工培训费 $2,000 与日常维修费 $1,200 均作为当期费用，不资本化！）
+    Depreciable amount = 88,000.00 − 8,000.00 = $80,000.00
+
+    • Straight-line:
+      Year 1 = Year 2 = 80,000.00 ÷ 5 = $16,000.00
+    • Sum-of-the-years'-digits (SYD = 1+2+3+4+5 = 15):
+      Year 1 = 80,000.00 × 5 ÷ 15 = $26,666.67
+      Year 2 = 80,000.00 × 4 ÷ 15 = $21,333.33
+    • Double declining-balance (rate = 2 ÷ 5 = 40%):
+      Year 1 = 88,000.00 × 40% = $35,200.00   (End BV = $52,800.00)
+      Year 2 = 52,800.00 × 40% = $21,120.00   (End BV = $31,680.00)`
+          }
+        ]
+      },
+      B: {
+        name: "冲刺卷 B（进阶变式）",
+        trans: [
+          {
+            id: "b_t1",
+            en: "Depreciation is the process of allocating the cost of a tangible fixed asset over its useful life. Depreciation does not represent a decline in market value but rather the allocation of historical cost.",
+            zh: "折旧是在有形固定资产的使用寿命内系统分摊其成本的过程。折旧并不代表市场价值的下降，而是历史成本的分摊。",
+            terms: "depreciation 折旧｜tangible fixed asset 有形固定资产｜allocation of historical cost 历史成本的分摊"
+          },
+          {
+            id: "b_t2",
+            en: "Restricted cash refers to cash that cannot be used freely for normal business operations. Companies should report restricted cash separately from regular cash on the balance sheet.",
+            zh: "受限现金是指不能自由用于正常经营活动的现金。企业应当在资产负债表上将受限现金与普通现金分开列报。",
+            terms: "restricted cash 受限现金｜report separately 分开列报"
+          },
+          {
+            id: "b_t3",
+            en: "Goodwill is usually recognized when one company acquires another company for a price higher than the fair value of identifiable net assets. Internally generated goodwill should not be recognized as an asset under accounting standards.",
+            zh: "商誉通常在一家公司以高于可辨认净资产公允价值的价格收购另一家公司时确认。根据会计准则，内部自创商誉不得确认为一项资产。",
+            terms: "goodwill 商誉｜identifiable net assets 可辨认净资产｜internally generated goodwill 内部自创商誉"
+          },
+          {
+            id: "b_t4",
+            en: "The matching principle requires companies to recognize expenses in the same period as the related revenues are earned. Adjusting entries are often necessary at the end of an accounting period to ensure proper matching between revenues and expenses.",
+            zh: "配比原则要求企业在确认相关收入的同一期间确认费用。会计期末通常需要编制调整分录，以确保收入与费用的恰当配比。",
+            terms: "matching principle 配比原则｜adjusting entries 调整分录"
+          },
+          {
+            id: "b_t5",
+            en: "The Statement of Financial Position shows the company's assets, liabilities, and equity at a certain date. The Income Statement measures operating performance over a period of time, while the Cash Flow Statement explains changes in cash balances resulting from business activities.",
+            zh: "财务状况表（资产负债表）反映企业在某一特定日期的资产、负债和权益；利润表衡量一定时期内的经营业绩；现金流量表解释由业务活动引起的现金余额变动。",
+            terms: "Statement of Financial Position 财务状况表｜operating performance 经营业绩"
+          }
+        ],
+        mcqs: [
+          { q: "1. A company's liabilities decrease by $2,500 and owner's equity increases by $4,000. What happens to total assets?", opts: ["Decrease by $6,500", "Increase by $6,500", "Increase by $1,500", "Decrease by $1,500"], ans: 2, exp: "ΔAssets = −2,500 + 4,000 = +$1,500。" },
+          { q: "2. Why is employee morale generally NOT recorded as an asset in financial statements?", opts: ["Matching principle", "Going concern principle", "Historical cost principle", "Money measurement principle"], ans: 3, exp: "员工士气无法以货币可靠计量（Money measurement principle）。" },
+          { q: "3. Sales Discounts is classified as a(n):", opts: ["Operating expense account", "Contra revenue account", "Asset account", "Liability account"], ans: 1, exp: "Sales Discounts 是收入备抵账户（Contra revenue account）。" },
+          { q: "4. Which inventory method assigns the MOST RECENT (newest) purchase costs to Cost of Goods Sold?", opts: ["FIFO", "LIFO", "Weighted average", "Specific identification"], ans: 1, exp: "LIFO（后进先出）把最新购货成本先计入 COGS。" },
+          { q: "5. Under the percentage-of-sales approach, if credit sales are $400,000, the estimated bad debt rate is 2.5%, and the unadjusted Allowance has a credit balance of $1,200, current-period Bad Debt Expense is:", opts: ["$8,800", "$10,000", "$11,200", "$1,200"], ans: 1, exp: "销售百分比法（利润表法）忽略调整前余额：400,000 × 2.5% = $10,000。" },
+          { q: "6. Using an aging schedule, required ending Allowance is $9,000 (Cr). If the unadjusted Allowance has a DEBIT balance of $600, the adjusting entry credits Allowance for:", opts: ["$8,400", "$9,000", "$9,600", "$600"], ans: 2, exp: "调整前为借方余额时，应补提金额 = 9,000 + 600 = $9,600。" },
+          { q: "7. A company buys equipment with a 4-year non-interest-bearing note payable of $500,000 at an 8% discount rate. The PV of the note (≈ $367,515) yields a Year 1 interest expense closest to:", opts: ["$29,401", "$40,000", "$12,500", "$36,752"], ans: 0, exp: "首年利息费用 = $367,515 × 8% ≈ $29,401（实际利率法）。" },
+          { q: "8. The cost of installing a fence around a company's factory property is classified as:", opts: ["Land", "Buildings", "Land Improvements", "Intangible Assets"], ans: 2, exp: "围栏（fence）属于土地改良设施（Land Improvements）。" },
+          { q: "9. When a non-monetary asset exchange HAS commercial substance, any gain or loss on the exchange should be:", opts: ["Deferred until the new asset is sold", "Recognized immediately", "Recorded directly in Owner's Capital", "Added to Goodwill"], ans: 1, exp: "具有商业实质的非货币性资产交换，损益应当立即确认。" },
+          { q: "10. Under IAS 36, goodwill impairment is tested at least annually at the level of the:", opts: ["Individual invoice", "Entire stock market", "Cash-generating unit (CGU)", "Accounts receivable aging bucket"], ans: 2, exp: "商誉基于其所属的现金产出单元（CGU）进行年度减值测试。" }
+        ],
+        tfs: [
+          { q: "1. Notes to financial statements explain significant accounting policies and provide additional details on statement items.", ans: "T", exp: "对。附注提供会计政策和项目补充说明。" },
+          { q: "2. In a T-account, a debit always increases the balance of an account.", ans: "F", exp: "错。借方增加资产、费用与提款，减少负债、资本与收入。" },
+          { q: "3. Under cash basis accounting, service revenue is recognized when the services are performed, even before cash is collected.", ans: "F", exp: "错。提供服务时确认是权责发生制；收付实现制在收到现金时确认。" },
+          { q: "4. A sales allowance does NOT require the seller to restore merchandise to inventory because the buyer keeps the goods.", ans: "T", exp: "对。折让仅调整售价，无须恢复存货。" },
+          { q: "5. Under the net method, if a buyer pays after the discount period expires, the buyer records Discounts Lost.", ans: "T", exp: "对。净价法下逾期付款借记 Discounts Lost。" },
+          { q: "6. Restricted cash for retiring long-term debt should be combined with regular cash on the balance sheet.", ans: "F", exp: "错。受限现金必须与普通现金分开列报。" },
+          { q: "7. When a previously written-off account is recovered under the allowance method, the company first reverses the write-off and then records cash collection.", ans: "T", exp: "对。收回已核销坏账须做两步分录。" },
+          { q: "8. A refund of an unused construction insurance premium that was previously capitalized reduces the building's capitalized cost.", ans: "T", exp: "对。退回的未用保险费冲减已资本化的建筑成本。" },
+          { q: "9. Before disposing of a fixed asset mid-year, depreciation must be recorded up to the date of disposal.", ans: "T", exp: "对。处置前先补提截至处置日的折旧。" },
+          { q: "10. Under IFRS, all research and development expenditures must be expensed immediately, even if all development capitalization criteria are met.", ans: "F", exp: "错。满足 IAS 38 第 57 段六项条件的开发支出应予资本化。" }
+        ],
+        probs: [
+          {
+            id: "b_p1", title: "1. 日常经济业务（Daily Transactions & Equation Check）", pts: 8,
+            prompt: `Nova Design Co. completed the following transactions in June 2026. Record the journal entries and compute <strong>Ending Cash, Net Income, Ending Owner's Equity, and Total Assets</strong>:<br/>
+                     • June 1: Owner invested <strong>$35,000</strong> cash.<br/>
+                     • June 3: Purchased computer equipment costing <strong>$12,000</strong>, paying <strong>$4,000</strong> cash and signing a note payable for <strong>$8,000</strong>.<br/>
+                     • June 7: Performed design services for cash, <strong>$6,800</strong>.<br/>
+                     • June 12: Performed design services on account, <strong>$11,200</strong>.<br/>
+                     • June 18: Paid office rent <strong>$2,400</strong> and utilities <strong>$600</strong> in cash.<br/>
+                     • June 24: Collected <strong>$7,000</strong> cash from the June 12 customer.<br/>
+                     • June 29: Owner withdrew <strong>$1,800</strong> cash.`,
+            ans: `June 1:  Dr Cash                              35,000.00 / Cr Owner's Capital       35,000.00
+June 3:  Dr Equipment                         12,000.00
+             Cr Cash                               4,000.00
+             Cr Notes Payable                      8,000.00
+June 7:  Dr Cash                               6,800.00 / Cr Service Revenue       6,800.00
+June 12: Dr Accounts Receivable               11,200.00 / Cr Service Revenue      11,200.00
+June 18: Dr Rent Expense                       2,400.00
+         Dr Utilities Expense                    600.00
+             Cr Cash                               3,000.00
+June 24: Dr Cash                               7,000.00 / Cr Accounts Receivable    7,000.00
+June 29: Dr Owner's Withdrawals                1,800.00 / Cr Cash                   1,800.00
+
+• Ending Cash = 35,000 − 4,000 + 6,800 − 3,000 + 7,000 − 1,800 = $40,000.00
+• Net Income = (6,800 + 11,200) − (2,400 + 600) = $15,000.00
+• Ending Owner's Equity = 35,000 + 15,000 − 1,800 = $48,200.00
+• Total Assets = Cash 40,000 + A/R 4,200 + Equip 12,000 = $56,200.00 (= Notes 8,000 + OE 48,200)`
+          },
+          {
+            id: "b_p2", title: "2. 期末调整及下期结算（Adjusting Entries & Subsequent Payment）", pts: 8,
+            prompt: `Prepare the adjusting entries on <strong>December 31, 2026</strong>, plus the <strong>Jan 5, 2027</strong> payment entry in item (4):<br/>
+                     (1) Supplies: opening balance <strong>$600</strong>, purchased <strong>$1,900</strong> during the year; Dec 31 physical count shows <strong>$750</strong> remaining.<br/>
+                     (2) On Sept 1, 2026, paid <strong>$18,000</strong> for 12 months of office rent in advance (debited to Prepaid Rent).<br/>
+                     (3) Collected <strong>$9,600</strong> in advance for 8 equal-priced monthly workshops (credited to Unearned Service Revenue); 3 workshops delivered by Dec 31.<br/>
+                     (4) Salaries incurred but unpaid at Dec 31 total <strong>$2,800</strong>; paid in cash on <strong>Jan 5, 2027</strong>.`,
+            ans: `(1) Supplies used = 600 + 1,900 − 750 = $1,750.00
+    Dr Supplies Expense                        1,750.00 / Cr Supplies                  1,750.00
+
+(2) Expired rent (Sept–Dec = 4 months) = 18,000 × (4 ÷ 12) = $6,000.00
+    Dr Rent Expense                            6,000.00 / Cr Prepaid Rent              6,000.00
+
+(3) Workshop revenue earned = (9,600 ÷ 8) × 3 = $3,600.00
+    Dr Unearned Service Revenue                3,600.00 / Cr Service Revenue           3,600.00
+
+(4) Dec 31, 2026:
+    Dr Salaries Expense                        2,800.00 / Cr Salaries Payable          2,800.00
+    Jan 5, 2027 (payment of accrued salaries):
+    Dr Salaries Payable                        2,800.00 / Cr Cash                      2,800.00`
+          },
+          {
+            id: "b_p3", title: "3. 存货计价（Moving Average vs Periodic Weighted Average）", pts: 9,
+            prompt: `March inventory records for Peak Co.:<br/>
+                     • Mar 1 Beginning inventory: <strong>100 units @ $20.00</strong><br/>
+                     • Mar 8 Purchase: <strong>100 units @ $24.00</strong><br/>
+                     • Mar 15 Sale: <strong>120 units</strong><br/>
+                     • Mar 22 Purchase: <strong>120 units @ $27.00</strong><br/>
+                     • Mar 28 Sale: <strong>100 units</strong><br/>
+                     Compute <strong>COGS</strong> and <strong>Ending Inventory</strong> under (1) <strong>Perpetual Moving Average</strong> (5 分) and (2) <strong>Periodic Weighted Average</strong> (4 分). Round to 2 decimal places.`,
+            ans: `(1) Perpetual Moving Average 永续移动加权平均（每次购货后重算均价）：
+    • Mar 8 购后：200 units，总成本 = 2,000 + 2,400 = $4,400.00 → 均价 = $22.00/unit
+    • Mar 15 售 120 units：COGS₁ = 120 × $22.00 = $2,640.00
+      剩余 80 units × $22.00 = $1,760.00
+    • Mar 22 购后：200 units，总成本 = 1,760 + 3,240 = $5,000.00 → 均价 = $25.00/unit
+    • Mar 28 售 100 units：COGS₂ = 100 × $25.00 = $2,500.00
+    ⇒ Total COGS = 2,640.00 + 2,500.00 = $5,140.00
+    ⇒ Ending Inventory = 100 × $25.00 = $2,500.00   （验算：5,140 + 2,500 = $7,640.00）
+
+(2) Periodic Weighted Average 定期一次加权平均：
+    Total units = 100 + 100 + 120 = 320 units；已售 = 220 units；期末 = 100 units
+    COGAFS = 2,000 + 2,400 + 3,240 = $7,640.00
+    Unit cost = $7,640.00 ÷ 320 = $23.875/unit
+    ⇒ Ending Inventory = 100 × 23.875 = $2,387.50
+    ⇒ COGS = 220 × 23.875 = $5,252.50   （验算：2,387.50 + 5,252.50 = $7,640.00）`
+          },
+          {
+            id: "b_p4", title: "4. 商品购销（Seller视角：折让 + 净价法失效折扣）", pts: 10,
+            prompt: `Seller uses the <strong>perpetual inventory system</strong>.<br/>
+                     • Nov 1: Sold <strong>80 units @ $150.00</strong> on account (cost: <strong>$90.00/unit</strong>), terms <strong>2/10, n/30, FOB destination</strong>. Seller paid <strong>$320</strong> cash for freight-out.<br/>
+                     • Nov 4: Customer returned <strong>5 nondefective units</strong>.<br/>
+                     • Nov 6: Seller granted a <strong>$250 sales allowance</strong> for minor defects (customer keeps the goods).<br/>
+                     <strong>Required:</strong> (1) Under the <strong>Gross Method</strong>, record all Nov 1–6 entries plus Nov 11 cash receipt (within discount period), and compute <strong>Net Sales</strong> &amp; <strong>Gross Profit</strong> (6 分). (2) Under the <strong>Net Method</strong>, if the customer does NOT pay within 10 days and settles on Nov 25, record the <strong>discount-expiry</strong> entry and the <strong>Nov 25 collection</strong> entry (4 分).`,
+            ans: `(1) Gross Method 总价法（卖方）：
+    Nov 1 (收入): Dr Accounts Receivable        12,000.00 / Cr Sales Revenue          12,000.00
+    Nov 1 (成本): Dr Cost of Goods Sold          7,200.00 / Cr Merchandise Inventory   7,200.00
+    Nov 1 (运费): Dr Delivery Expense              320.00 / Cr Cash                      320.00
+    Nov 4 (退货): Dr Sales Returns & Allow.        750.00 / Cr Accounts Receivable       750.00
+                  Dr Merchandise Inventory         450.00 / Cr Cost of Goods Sold        450.00
+    Nov 6 (折让): Dr Sales Returns & Allow.        250.00 / Cr Accounts Receivable       250.00  (⚠️ 不恢复存货!)
+    Nov 11 (收款，剩余应收=12,000−750−250=$11,000，折扣=11,000×2%=$220.00):
+                  Dr Cash                       10,780.00
+                  Dr Sales Discounts               220.00
+                      Cr Accounts Receivable    11,000.00
+    • Net Sales = 12,000.00 − (750 + 250) − 220.00 = $10,780.00
+    • Net COGS = 7,200.00 − 450.00 = $6,750.00
+    • Gross Profit = 10,780.00 − 6,750.00 = $4,030.00
+
+(2) Net Method 净价法（卖方逾期两步）：
+    （初记净应收 11,760 − 净退货 735 − 净折让 245 = 10,780；失效折扣 = $220.00）
+    折扣期满未收款: Dr Accounts Receivable         220.00 / Cr Sales Discounts Forfeited 220.00
+    Nov 25 收全款:  Dr Cash                       11,000.00 / Cr Accounts Receivable    11,000.00`
+          },
+          {
+            id: "b_p5", title: "5. 固定资产（一揽子 + 票据现值 + 年中折旧与处置）", pts: 10,
+            prompt: `(1) <strong>Lump-sum purchase:</strong> Paid <strong>$270,000</strong> cash for Land (fair value <strong>$180,000</strong>) and Building (fair value <strong>$120,000</strong>). Allocate the cost to each asset. (2 分)<br/>
+                     (2) <strong>Note payable present value:</strong> On Jan 1, acquired equipment by paying <strong>$200,000</strong> cash and signing a 3-year non-interest-bearing note payable of <strong>$300,000</strong> (market discount rate: <strong>10%</strong>). Compute the note's <strong>present value</strong>, total <strong>Equipment cost</strong>, and <strong>Year 1 interest expense</strong> (round to 2 decimal places). (4 分)<br/>
+                     (3) <strong>Partial-year &amp; disposal depreciation:</strong> A separate machine costing <strong>$50,000</strong> (salvage <strong>$2,000</strong>, life <strong>4 years</strong>, straight-line) was purchased on <strong>July 1, Year 1</strong> and disposed of on <strong>March 31, Year 3</strong>. Compute Year 1 depreciation, pre-disposal Year 3 depreciation, Accumulated Depreciation at disposal, and Carrying Amount at disposal. (4 分)`,
+            ans: `(1) 总公允价值 = 180,000 + 120,000 = $300,000.00
+    • Land = 270,000 × (180,000 ÷ 300,000) = $162,000.00
+    • Building = 270,000 × (120,000 ÷ 300,000) = $108,000.00
+
+(2) PV of note = 300,000 ÷ (1.10)³ = 300,000 ÷ 1.331 = $225,394.44
+    • Total Equipment Cost = 200,000.00 + 225,394.44 = $425,394.44
+    • Year 1 Interest Expense = 225,394.44 × 10% = $22,539.44
+
+(3) Annual straight-line depreciation = (50,000 − 2,000) ÷ 4 = $12,000.00
+    • Year 1 (Jul–Dec, 6 mos) = 12,000.00 × (6 ÷ 12) = $6,000.00
+    • Year 2 (full year) = $12,000.00
+    • Year 3 pre-disposal (Jan–Mar, 3 mos) = 12,000.00 × (3 ÷ 12) = $3,000.00
+    • Accumulated Depreciation at disposal = 6,000 + 12,000 + 3,000 = $21,000.00
+    • Carrying Amount at disposal = 50,000.00 − 21,000.00 = $29,000.00`
+          }
+        ]
+      }
+    };
+
+    let activePaper = "A";
+    let timerSec = 120 * 60;
+    let timerId = null;
+
+    function getPS(p) {
+      if (!state.papers) state.papers = {};
+      if (!state.papers[p]) state.papers[p] = { mcqAns: {}, tfAns: {}, scratch: {}, selfScores: {}, graded: false };
+      return state.papers[p];
+    }
+
+    function drawTimer() {
+      const m = String(Math.floor(timerSec / 60)).padStart(2, "0");
+      const s = String(timerSec % 60).padStart(2, "0");
+      const el = document.getElementById("examTimer");
+      el.textContent = `${m}:${s}`;
+      el.classList.toggle("low", timerSec < 600);
+    }
+    document.getElementById("timerStart").addEventListener("click", () => {
+      if (timerId) return;
+      timerId = setInterval(() => {
+        if (timerSec > 0) { timerSec--; drawTimer(); }
+        else { clearInterval(timerId); timerId = null; }
+      }, 1000);
+    });
+    document.getElementById("timerPause").addEventListener("click", () => { clearInterval(timerId); timerId = null; });
+    document.getElementById("timerReset").addEventListener("click", () => { clearInterval(timerId); timerId = null; timerSec = 120 * 60; drawTimer(); });
+
+    document.querySelectorAll("#paperSeg button").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#paperSeg button").forEach(x => x.classList.remove("active"));
+        btn.classList.add("active");
+        activePaper = btn.dataset.paper;
+        allExpOpen = false;
+        document.getElementById("toggleAllExpBtn").textContent = "展开本卷解析";
+        renderExam();
+      });
+    });
+
+    function renderExam() {
+      const paper = EXAM_PAPERS[activePaper];
+      const ps = getPS(activePaper);
+
+      // 一、术语翻译（5 × 5 = 25）
+      document.getElementById("exTransContainer").innerHTML = paper.trans.map((t, i) => {
+        const sc = ps.selfScores[t.id] ?? "";
+        return `<div class="q-item">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+            <strong>翻译 ${i + 1}（5 分）</strong>
+            <span class="self-score">自评得分 <input type="number" min="0" max="5" step="0.5" data-exscore="${t.id}" value="${sc}" /> / 5</span>
+          </div>
+          <div style="font-size:14px;line-height:1.7;margin-bottom:6px;">${t.en}</div>
+          <textarea class="scratch" data-exscratch="${t.id}" placeholder="在此输入你的中文译文（自动保存）..." style="min-height:66px;">${ps.scratch[t.id] || ""}</textarea>
+          <button class="btn btn-sm" data-exrev="tr_${t.id}">👁 显示参考译文与术语</button>
+          <div class="q-exp" id="exans_tr_${t.id}">
+            <div><strong>参考译文：</strong>${t.zh}</div>
+            <div style="margin-top:4px;font-size:12.5px;color:var(--primary);"><strong>采分术语：</strong>${t.terms}</div>
+          </div>
+        </div>`;
+      }).join("");
+
+      // 二、单选（10 × 2 = 20）
+      document.getElementById("exMcqContainer").innerHTML = paper.mcqs.map((item, i) => {
+        const picked = ps.mcqAns[i];
+        const cls = ps.graded ? (picked === item.ans ? "correct" : "wrong") : "";
+        return `<div class="q-item ${cls}">
+          <div class="q-stem">${item.q}</div>
+          <div class="q-opts">
+            ${item.opts.map((o, oi) => {
+              const letter = String.fromCharCode(65 + oi);
+              let oc = "";
+              if (ps.graded) {
+                if (oi === item.ans) oc = "is-right";
+                else if (oi === picked && picked !== item.ans) oc = "is-wrong";
+              }
+              return `<label class="opt-label ${oc}">
+                <input type="radio" name="exmcq_${activePaper}_${i}" value="${oi}" ${picked === oi ? "checked" : ""} />
+                <span><strong>${letter}.</strong> ${o}</span>
+              </label>`;
+            }).join("")}
+          </div>
+          <div class="q-exp ${ps.graded ? "show" : ""}"><strong>正确答案：${String.fromCharCode(65 + item.ans)}</strong> ｜ ${item.exp}</div>
+        </div>`;
+      }).join("");
+
+      // 三、判断（10 × 1 = 10）
+      document.getElementById("exTfContainer").innerHTML = paper.tfs.map((item, i) => {
+        const picked = ps.tfAns[i];
+        const cls = ps.graded ? (picked === item.ans ? "correct" : "wrong") : "";
+        return `<div class="q-item ${cls}">
+          <div class="q-stem">${item.q}</div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            ${["T", "F"].map(v => {
+              let oc = "";
+              if (ps.graded) {
+                if (v === item.ans) oc = "is-right";
+                else if (v === picked && picked !== item.ans) oc = "is-wrong";
+              }
+              return `<label class="opt-label ${oc}" style="min-width:130px;">
+                <input type="radio" name="extf_${activePaper}_${i}" value="${v}" ${picked === v ? "checked" : ""} />
+                <span><strong>${v === "T" ? "T · 正确" : "F · 错误"}</strong></span>
+              </label>`;
+            }).join("")}
+          </div>
+          <div class="q-exp ${ps.graded ? "show" : ""}"><strong>正确答案：${item.ans}</strong> ｜ ${item.exp}</div>
+        </div>`;
+      }).join("");
+
+      // 四、会计处理题（5 题 = 45 分）
+      document.getElementById("exProbContainer").innerHTML = paper.probs.map(p => {
+        const sc = ps.selfScores[p.id] ?? "";
+        return `<div class="q-item">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+            <strong>${p.title}（${p.pts} 分）</strong>
+            <span class="self-score">自评得分 <input type="number" min="0" max="${p.pts}" step="0.5" data-exscore="${p.id}" value="${sc}" /> / ${p.pts}</span>
+          </div>
+          <div style="font-size:13.8px;color:var(--text-muted);line-height:1.7;margin-bottom:6px;">${p.prompt}</div>
+          <textarea class="scratch" data-exscratch="${p.id}" placeholder="在此输入分录与计算过程（保留两位小数，自动保存）..." style="min-height:110px;">${ps.scratch[p.id] || ""}</textarea>
+          <button class="btn btn-sm" data-exrev="pr_${p.id}">👁 显示标准答案与评分要点</button>
+          <pre class="je" id="exans_pr_${p.id}" style="display:none;margin-top:10px;">${p.ans}</pre>
+        </div>`;
+      }).join("");
+
+      // Listeners
+      document.querySelectorAll("#tab-exam input[name^='exmcq_']").forEach(r =>
+        r.addEventListener("change", () => {
+          const i = +r.name.split("_")[2];
+          ps.mcqAns[i] = +r.value; save();
+        })
+      );
+      document.querySelectorAll("#tab-exam input[name^='extf_']").forEach(r =>
+        r.addEventListener("change", () => {
+          const i = +r.name.split("_")[2];
+          ps.tfAns[i] = r.value; save();
+        })
+      );
+      document.querySelectorAll("#tab-exam textarea[data-exscratch]").forEach(t =>
+        t.addEventListener("input", () => { ps.scratch[t.dataset.exscratch] = t.value; save(); })
+      );
+      document.querySelectorAll("#tab-exam input[data-exscore]").forEach(inp =>
+        inp.addEventListener("input", () => {
+          const max = +inp.max;
+          const v = inp.value === "" ? "" : Math.max(0, Math.min(max, +inp.value));
+          ps.selfScores[inp.dataset.exscore] = v; save(); updateScores();
+        })
+      );
+      document.querySelectorAll("#tab-exam button[data-exrev]").forEach(btn =>
+        btn.addEventListener("click", () => {
+          const box = document.getElementById("exans_" + btn.dataset.exrev);
+          const isPre = box.tagName === "PRE";
+          const open = isPre ? box.style.display === "block" : box.classList.contains("show");
+          if (isPre) box.style.display = open ? "none" : "block";
+          else box.classList.toggle("show", !open);
+          btn.textContent = open ? "👁 显示标准答案" : "🙈 隐藏标准答案";
+        })
+      );
+      updateScores();
+    }
+
+    function calcPaperTotal(pKey) {
+      const paper = EXAM_PAPERS[pKey];
+      const ps = getPS(pKey);
+      let sMcq = 0, sTf = 0;
+      paper.mcqs.forEach((m, i) => { if (ps.mcqAns[i] === m.ans) sMcq += 2; });
+      paper.tfs.forEach((t, i) => { if (ps.tfAns[i] === t.ans) sTf += 1; });
+      const sTrans = paper.trans.reduce((a, t) => a + (ps.selfScores[t.id] === "" || ps.selfScores[t.id] == null ? 0 : +ps.selfScores[t.id]), 0);
+      const sProb = paper.probs.reduce((a, p) => a + (ps.selfScores[p.id] === "" || ps.selfScores[p.id] == null ? 0 : +ps.selfScores[p.id]), 0);
+      const obj = sMcq + sTf;
+      const total = (ps.graded ? obj : 0) + sTrans + sProb;
+      return { sMcq, sTf, obj, sTrans, sProb, total, graded: ps.graded };
+    }
+
+    function updateScores() {
+      const cur = calcPaperTotal(activePaper);
+      const fmtS = n => Number(n).toFixed(1).replace(/\.0$/, "");
+      if (cur.graded) {
+        document.getElementById("liveScore").textContent = `客观：${cur.obj}/30 ｜ 总分：${fmtS(cur.total)} / 100`;
+        document.getElementById("resultBanner").classList.add("show");
+        document.getElementById("bannerTitle").textContent = `${EXAM_PAPERS[activePaper].name} · 判分结果`;
+        document.getElementById("bannerSub").textContent = `翻译自评 ${fmtS(cur.sTrans)}/25 ｜ 单选 ${cur.sMcq}/20 ｜ 判断 ${cur.sTf}/10 ｜ 会计处理自评 ${fmtS(cur.sProb)}/45`;
+        document.getElementById("bannerScore").textContent = `${fmtS(cur.total)} / 100`;
+      } else {
+        document.getElementById("liveScore").textContent = `主观自评：${fmtS(cur.sTrans + cur.sProb)} / 70`;
+        document.getElementById("resultBanner").classList.remove("show");
+      }
+      const best = ["A", "B"].map(k => calcPaperTotal(k)).filter(x => x.graded).map(x => x.total);
+      document.getElementById("statScore").textContent = best.length ? `${fmtS(Math.max(...best))} / 100` : "未提交";
+    }
+
+    document.getElementById("gradeBtn").addEventListener("click", () => {
+      getPS(activePaper).graded = true;
+      save(); renderExam();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    let allExpOpen = false;
+    document.getElementById("toggleAllExpBtn").addEventListener("click", () => {
+      allExpOpen = !allExpOpen;
+      document.querySelectorAll("#tab-exam .q-exp").forEach(e => e.classList.toggle("show", allExpOpen));
+      document.querySelectorAll("#tab-exam pre[id^='exans_']").forEach(e => e.style.display = allExpOpen ? "block" : "none");
+      document.getElementById("toggleAllExpBtn").textContent = allExpOpen ? "收起本卷解析" : "展开本卷解析";
+    });
+
+    document.getElementById("resetExamBtn").addEventListener("click", () => {
+      if (!confirm(`确定清空「${EXAM_PAPERS[activePaper].name}」的全部作答与自评得分吗？`)) return;
+      state.papers[activePaper] = { mcqAns: {}, tfAns: {}, scratch: {}, selfScores: {}, graded: false };
+      save(); renderExam();
+    });
+
+    renderExam();
+    updateProgressUI();
+
+    /* ============================================================
+       TAB 5: TEACHER PRACTICE PACKET (ALL 90 QUESTIONS)
+    ============================================================ */
+    const TP_TRANS = [
+      { n: 1, en: "Under the going concern assumption, accountants assume that a business will continue operating in the foreseeable future. Therefore, assets are normally recorded based on their historical cost rather than liquidation value.", zh: "在持续经营假设下，会计人员假定企业将在可预见的未来继续经营。因此，资产通常按历史成本而非清算价值记录。", terms: "going concern assumption 持续经营假设｜historical cost 历史成本｜liquidation value 清算价值" },
+      { n: 2, en: "Accrual accounting recognizes revenues when they are earned and expenses when they are incurred, regardless of when cash is received or paid. This approach improves the matching between revenues and expenses.", zh: "权责发生制会计在收入赚取时确认收入，在费用发生时确认费用，而不论现金何时收到或支付。这种方法改善了收入与费用之间的配比。", terms: "accrual accounting 权责发生制会计｜matching 配比" },
+      { n: 3, en: "The balance sheet reports a company's assets, liabilities, and shareholders' equity at a specific date. It helps users evaluate the firm's liquidity and financial structure.", zh: "资产负债表报告企业在特定日期的资产、负债和股东权益。它有助于使用者评估企业的流动性和财务结构。", terms: "balance sheet 资产负债表｜liquidity 流动性｜financial structure 财务结构" },
+      { n: 4, en: "In double-entry accounting, every transaction affects at least two accounts. Total debits must always equal total credits after each transaction is recorded.", zh: "在复式记账中，每笔交易至少影响两个账户。每笔交易记录完成后，借方总额必须始终等于贷方总额。", terms: "double-entry accounting 复式记账｜debits / credits 借方 / 贷方" },
+      { n: 5, en: "Accounts receivable arises when a company sells goods or services on credit. If some customers fail to pay, the company may recognize bad debt expense and establish an allowance account.", zh: "当企业赊销商品或提供服务时产生应收账款。如果部分客户未能付款，企业可能会确认坏账费用并设立备抵账户（坏账准备）。", terms: "accounts receivable 应收账款｜bad debt expense 坏账费用｜allowance account 备抵账户" },
+      { n: 6, en: "Unearned revenue represents cash received before goods or services are provided to customers. Because the company still has an obligation to perform in the future, unearned revenue is reported as a liability.", zh: "预收收入（递延收入）是指在向客户提供商品或服务之前收到的现金。由于企业在未来仍承担履约义务，因此预收收入列报为一项负债。", terms: "unearned revenue 预收收入/递延收入｜obligation to perform 履约义务｜liability 负债" },
+      { n: 7, en: "The statement of cash flows reports operating, investing, and financing cash activities during an accounting period. This statement helps users assess the company's ability to generate future cash flows.", zh: "现金流量表报告会计期间内的经营、投资和筹资现金活动。该报表有助于使用者评估企业未来产生现金流的能力。", terms: "statement of cash flows 现金流量表｜operating, investing, and financing 经营、投资和筹资" },
+      { n: 8, en: "According to the business entity assumption, personal transactions of the owner should not be mixed with business transactions. Accounting information is recorded only when it can be measured reliably in monetary terms. Non-financial information is generally excluded from accounting records.", zh: "根据会计主体假设，业主的个人交易不应与企业交易混为一谈。只有当会计信息能够以货币可靠计量时才予以记录；非财务信息通常排除在会计记录之外。", terms: "business entity assumption 会计主体假设｜measured reliably in monetary terms 以货币可靠计量" },
+      { n: 9, en: "A perpetual inventory system continuously updates inventory records after every purchase and sale transaction. As a result, companies can determine inventory balances and cost of goods sold at any time.", zh: "永续盘存制在每笔购销交易后持续更新存货记录。因此，企业可以随时确定存货余额和销货成本。", terms: "perpetual inventory system 永续盘存制｜cost of goods sold 销货成本" },
+      { n: 10, en: "Under FIFO, the oldest inventory costs are assigned to cost of goods sold first, while ending inventory consists mainly of the most recent purchase costs. FIFO often results in higher ending inventory during periods of rising prices.", zh: "在先进先出法（FIFO）下，最早的存货成本先计入销货成本，而期末存货主要由最近的购货成本构成。在物价上涨期间，先进先出法通常导致更高的期末存货。", terms: "FIFO 先进先出法｜ending inventory 期末存货｜rising prices 物价上涨" },
+      { n: 11, en: "When goods are shipped FOB shipping point, ownership transfers to the buyer once the goods leave the seller's warehouse. Therefore, freight costs paid by the buyer are included in inventory cost.", zh: "当商品按装运点交货（FOB shipping point）发运时，所有权在商品离开卖方仓库时转移给买方。因此，买方支付的运费计入存货成本。", terms: "FOB shipping point 装运点交货｜freight costs 运费" },
+      { n: 12, en: "Depreciation is the process of allocating the cost of a tangible fixed asset over its useful life. Depreciation does not represent a decline in market value but rather the allocation of historical cost.", zh: "折旧是在有形固定资产的使用寿命内系统分摊其成本的过程。折旧并不代表市场价值的下降，而是历史成本的分摊。", terms: "depreciation 折旧｜tangible fixed asset 有形固定资产｜allocation of historical cost 历史成本分摊" },
+      { n: 13, en: "After journal entries are prepared, accountants transfer the information to ledger accounts through the posting process. During posting, the date, account titles, amounts, and reference numbers are entered into the appropriate ledger accounts to maintain complete accounting records.", zh: "编制日记账分录后，会计人员通过过账程序将信息转记至分类账账户。过账时，日期、账户名称、金额和索引号被录入相应的分类账账户，以保持完整的会计记录。", terms: "journal entries 日记账分录｜ledger accounts 分类账账户｜posting process 过账程序" },
+      { n: 14, en: "Equipment cost includes not only the purchase price but also installation costs, transportation charges, and other expenditures necessary to prepare the asset for use. These costs should be capitalized rather than expensed immediately.", zh: "设备成本不仅包括购买价款，还包括安装费、运输费以及使资产达到预定可使用状态所必需的其他支出。这些成本应当资本化，而不是立即费用化。", terms: "capitalized 资本化｜expensed immediately 立即费用化" },
+      { n: 15, en: "Patents with limited useful lives should be amortized systematically over the periods benefited. However, intangible assets with indefinite useful lives are not amortized but tested periodically for impairment.", zh: "使用寿命有限的专利权应当在其受益期间内系统摊销。然而，使用寿命不确定的无形资产不予摊销，而是定期进行减值测试。", terms: "patents 专利权｜amortized 摊销｜indefinite useful lives 不确定使用寿命｜impairment 减值" },
+      { n: 16, en: "Restricted cash refers to cash that cannot be used freely for normal business operations. Companies should report restricted cash separately from regular cash on the balance sheet.", zh: "受限现金是指不能自由用于正常经营活动的现金。企业应当在资产负债表上将受限现金与普通现金分开列报。", terms: "restricted cash 受限现金｜report separately 分开列报" },
+      { n: 17, en: "Goodwill is usually recognized when one company acquires another company for a price higher than the fair value of identifiable net assets. Internally generated goodwill should not be recognized as an asset under accounting standards.", zh: "商誉通常在一家公司以高于可辨认净资产公允价值的价格收购另一家公司时确认。根据会计准则，内部自创商誉不得确认为一项资产。", terms: "goodwill 商誉｜identifiable net assets 可辨认净资产｜internally generated goodwill 内部自创商誉" },
+      { n: 18, en: "The matching principle requires companies to recognize expenses in the same period as the related revenues are earned. Adjusting entries are often necessary at the end of an accounting period to ensure proper matching between revenues and expenses.", zh: "配比原则要求企业在确认相关收入的同一期间确认费用。会计期末通常需要编制调整分录，以确保收入与费用的恰当配比。", terms: "matching principle 配比原则｜adjusting entries 调整分录" },
+      { n: 19, en: "The Statement of Financial Position shows the company's assets, liabilities, and equity at a certain date. The Income Statement measures operating performance over a period of time, while the Cash Flow Statement explains changes in cash balances resulting from business activities.", zh: "财务状况表（资产负债表）反映企业在某一特定日期的资产、负债和权益；利润表衡量一定时期内的经营业绩；现金流量表解释由业务活动引起的现金余额变动。", terms: "Statement of Financial Position 财务状况表｜operating performance 经营业绩" },
+      { n: 20, en: "The accounting equation forms the basis of the accounting system: Assets = Liabilities + Owner's Equity. Revenues increase owner's equity, while expenses and withdrawals reduce owner's equity. Every transaction affects at least two elements of the equation.", zh: "会计等式构成了会计系统的基础：资产 = 负债 + 所有者权益。收入增加所有者权益，而费用和提款减少所有者权益。每笔交易至少影响等式中的两个要素。", terms: "accounting equation 会计等式｜withdrawals 业主提款" }
+    ];
+
+    const TP_MCQS = [
+      // (一) 基础理论 1-18
+      { n: 1, g: 1, q: "A company's liabilities decrease by €1,000, while its owner's equity increases by €2,000. What happens to total assets?", opts: ["Decrease by €3,000", "Decrease by €1,000", "Increase by €3,000", "Increase by €1,000"], ans: 3, exp: "ΔAssets = −1,000 + 2,000 = +€1,000。" },
+      { n: 2, g: 1, q: "Which accounting assumption allows a company's operating activities to be divided into monthly, quarterly, and annual reporting periods?", opts: ["Money measurement", "Time period", "Business entity", "Historical cost"], ans: 1, exp: "会计分期假设（Time period）。" },
+      { n: 3, g: 1, q: "Where can users generally find additional explanations of significant accounting policies and financial statement items?", opts: ["Notes to Financial Statements", "Income Statement", "Trial Balance", "General Journal"], ans: 0, exp: "财务报表附注（Notes to Financial Statements）。" },
+      { n: 4, g: 1, q: "What is the process of transferring information from journal entries to individual ledger accounts called?", opts: ["Adjusting", "Closing", "Posting", "Reconciling"], ans: 2, exp: "过账（Posting）。" },
+      { n: 5, g: 1, q: "The owner of a company pays personal living expenses using personal funds. These expenses are not recorded in the company's accounting records. Which principle is being applied?", opts: ["Historical cost", "Going concern", "Business entity", "Matching"], ans: 2, exp: "会计主体原则（Business entity）。" },
+      { n: 6, g: 1, q: "Which accounting assumption states that a business is expected to continue operating for the foreseeable future?", opts: ["Going concern", "Business entity", "Time period", "Money measurement"], ans: 0, exp: "持续经营假设（Going concern）。" },
+      { n: 7, g: 1, q: "Which accounting principle requires assets to be initially recorded at the cost of acquiring them and preparing them for use?", opts: ["Going concern principle", "Historical cost principle", "Business entity principle", "Time period principle"], ans: 1, exp: "历史成本原则（Historical cost principle）。" },
+      { n: 8, g: 1, q: "Under the double-entry accounting system, which statement is correct?", opts: ["Every transaction must increase an asset", "Every transaction must affect cash", "Debit amounts must exceed credit amounts", "Total debits must equal total credits"], ans: 3, exp: "复式记账核心：借贷总额始终相等。" },
+      { n: 9, g: 1, q: "Which of the following is the most appropriate way to obtain Amazon's official annual financial statements?", opts: ["Search customer reviews on a shopping website", "Download its annual report from its investor relations website", "Read advertisements published by Amazon", "Review product descriptions on Amazon's website"], ans: 1, exp: "应从公司投资者关系官网（investor relations）获取官方年报。" },
+      { n: 10, g: 1, q: "Under accrual accounting, when should a company normally recognize revenue from providing services?", opts: ["When cash is collected", "When the customer places an order", "When the next accounting period begins", "When the services are performed"], ans: 3, exp: "权责发生制下在提供服务（赚取）时确认收入。" },
+      { n: 11, g: 1, q: "Which financial statement reports changes in shareholders' contributions and retained earnings during an accounting period?", opts: ["Income Statement", "Balance Sheet", "Statement of Cash Flows", "Statement of Changes in Equity"], ans: 3, exp: "所有者权益变动表（Statement of Changes in Equity）。" },
+      { n: 12, g: 1, q: "What is normally the first step in the accounting process?", opts: ["Identify and analyze business transactions and events", "Prepare financial statements", "Prepare a trial balance", "Post transactions to ledger accounts"], ans: 0, exp: "第一步是识别和分析经济交易与事项。" },
+      { n: 13, g: 1, q: "Which financial statement is most useful for evaluating a company's profitability over an accounting period?", opts: ["Balance Sheet", "Statement of Cash Flows", "Income Statement", "Notes to Financial Statements"], ans: 2, exp: "利润表（Income Statement）用于评估盈利能力。" },
+      { n: 14, g: 1, q: "Under cash basis accounting, revenue is generally recognized when:", opts: ["An invoice is issued", "Goods are delivered", "Cash is received", "An agreement is signed"], ans: 2, exp: "收付实现制在收到现金时确认收入。" },
+      { n: 15, g: 1, q: "To compare the total asset size of Alibaba and Amazon, which financial statement should an analyst primarily examine?", opts: ["Income Statement", "Statement of Cash Flows", "Balance Sheet", "Statement of Changes in Equity"], ans: 2, exp: "总资产列示于资产负债表（Balance Sheet）。" },
+      { n: 16, g: 1, q: "Which principle requires expenses to be recognized in the same accounting period as the revenues they help generate?", opts: ["Matching principle", "Going concern principle", "Money measurement principle", "Business entity principle"], ans: 0, exp: "配比原则（Matching principle）。" },
+      { n: 17, g: 1, q: "Which account normally has a debit balance?", opts: ["Accounts Payable", "Service Revenue", "Supplies Expense", "Unearned Revenue"], ans: 2, exp: "费用账户（Supplies Expense）正常余额在借方，其余三项均在贷方。" },
+      { n: 18, g: 1, q: "Which accounting principle explains why employee morale is generally not recorded as an asset in financial statements?", opts: ["Matching principle", "Going concern principle", "Historical cost principle", "Money measurement principle"], ans: 3, exp: "员工士气无法以货币可靠计量（Money measurement principle）。" },
+      // (二) 经营活动 19-36
+      { n: 19, g: 2, q: "Sales Discounts is classified as:", opts: ["Expense account", "Contra revenue account", "Asset account", "Liability account"], ans: 1, exp: "销售折扣是收入备抵账户（Contra revenue account）。" },
+      { n: 20, g: 2, q: "Unearned revenue should be classified as:", opts: ["Asset", "Expense", "Liability", "Equity"], ans: 2, exp: "预收收入代表未来履约义务，属于负债（Liability）。" },
+      { n: 21, g: 2, q: "What is the primary purpose of a trade discount?", opts: ["To reward customers for early payment", "To reduce the list price of goods, often according to purchase quantity or customer category", "To recognize bad debts", "To increase inventory quantities"], ans: 1, exp: "商业折扣按采购数量或客户类别减让目录价。" },
+      { n: 22, g: 2, q: "Goods are purchased FOB shipping point, and the buyer pays the transportation costs. How should these transportation costs generally be treated?", opts: ["As interest expense", "As part of inventory cost", "As an intangible asset", "As a reduction of accounts payable"], ans: 1, exp: "装运点交货下，买方承担的进货运费计入存货成本。" },
+      { n: 23, g: 2, q: "Under the FIFO inventory costing method, which costs are assigned to cost of goods sold first?", opts: ["The most recent purchase costs", "The highest purchase costs", "The oldest purchase costs", "The average purchase costs"], ans: 2, exp: "FIFO 先把最早（oldest）的采购成本转入 COGS。" },
+      { n: 24, g: 2, q: "Sept. 3: Purchased merchandise with invoice price $54,000 and credit terms of 2/15, n/45. Which journal entry should be recorded on Sept. 3?", opts: ["Dr Inventory 54,000; Cr Accounts Payable 54,000", "Dr Cash 54,000; Cr Accounts Payable 54,000", "Dr Accounts Receivable 54,000; Cr Sales Revenue 54,000", "Dr Inventory 52,920; Cr Cash 52,920"], ans: 0, exp: "总价法赊购：Dr Inventory 54,000 / Cr Accounts Payable 54,000。" },
+      { n: 25, g: 2, q: "Sept. 12: Paid the supplier within the discount period for the Question 24 purchase. How much cash should be paid?", opts: ["$54,000", "$52,920", "$1,080", "$55,080"], ans: 1, exp: "$54,000 × (1 − 2%) = $52,920（折扣 $1,080）。" },
+      { n: 26, g: 2, q: "When prepaid insurance expires, the adjusting entry should include:", opts: ["Debit Insurance Expense", "Credit Insurance Expense", "Debit Cash", "Credit Revenue"], ans: 0, exp: "Dr Insurance Expense / Cr Prepaid Insurance。" },
+      { n: 27, g: 2, q: "Which inventory method assigns the newest costs to cost of goods sold?", opts: ["FIFO", "Weighted average", "LIFO", "Specific identification"], ans: 2, exp: "LIFO（后进先出）把最新成本先计入 COGS。" },
+      { n: 28, g: 2, q: "Which document is commonly used to support notes receivable?", opts: ["Purchase order", "Promissory note", "Bank statement", "Debit memorandum"], ans: 1, exp: "正式本票（Promissory note）。" },
+      { n: 29, g: 2, q: "May 5: Sold 60 units of merchandise to a customer for $140 per unit under credit terms of 1/10, n/30. Record the revenue part only.", opts: ["Dr Cash 8,400; Cr Sales Revenue 8,400", "Dr Accounts Receivable 8,400; Cr Sales Revenue 8,400", "Dr Inventory 6,000; Cr Cost of Goods Sold 6,000", "Dr Sales Revenue 8,400; Cr Accounts Receivable 8,400"], ans: 1, exp: "60 × $140 = $8,400，赊销确认：Dr A/R 8,400 / Cr Sales Revenue 8,400。" },
+      { n: 30, g: 2, q: "May 5: The 60 units sold in Question 29 had cost $95 per unit. Record the cost part only.", opts: ["Dr Inventory 5,700; Cr Cost of Goods Sold 5,700", "Dr Cost of Goods Sold 5,700; Cr Inventory 5,700", "Dr Accounts Receivable 5,700; Cr Inventory 5,700", "Dr Cost of Goods Sold 8,400; Cr Inventory 8,400"], ans: 1, exp: "60 × $95 = $5,700，结转成本：Dr COGS 5,700 / Cr Inventory 5,700。" },
+      { n: 31, g: 2, q: "May 9: The customer returned 4 units purchased on May 5 (Question 29) because the products were unsuitable. What amount should be credited to Accounts Receivable?", opts: ["$380", "$560", "$420", "$5,700"], ans: 1, exp: "按售价冲减应收：4 × $140 = $560。" },
+      { n: 32, g: 2, q: "May 9: The returned units in Question 31 were restored to inventory because they were still in good condition. Which journal entry is correct?", opts: ["Dr Inventory 380; Cr Cost of Goods Sold 380", "Dr Cost of Goods Sold 380; Cr Inventory 380", "Dr Inventory 560; Cr Sales Revenue 560", "Dr Accounts Receivable 560; Cr Inventory 560"], ans: 0, exp: "无瑕疵退货按成本恢复存货：4 × $95 = $380。" },
+      { n: 33, g: 2, q: "May 13: The seller received the balance due from the May 5 sale (Question 29), less the return and the discount. How much cash should the seller receive?", opts: ["$7,761.60", "$7,840.00", "$8,400.00", "$7,896.00"], ans: 0, exp: "($8,400 − $560) × (1 − 1%) = $7,840 × 0.99 = $7,761.60。" },
+      { n: 34, g: 2, q: "Which of the following is generally NOT treated as cash at the reporting date?", opts: ["A post-dated check", "Currency on hand", "Demand deposits available for immediate use", "Coins held by the company"], ans: 0, exp: "远期支票（post-dated check）到期前应列报为应收款项。" },
+      { n: 35, g: 2, q: "A company estimates that some customers will not pay their outstanding invoices. Under the allowance method, which accounting treatment is appropriate?", opts: ["Immediately reduce sales revenue", "Recognize bad debt expense and an allowance for doubtful accounts", "Increase cash and accounts payable", "Record the uncollectible amount as an intangible asset"], ans: 1, exp: "备抵法：Dr Bad Debt Expense / Cr Allowance for Doubtful Accounts。" },
+      { n: 36, g: 2, q: "If estimated bad debt rate is 3% and credit sales equal $500,000, bad debt expense equals:", opts: ["$1,500", "$5,000", "$15,000", "$50,000"], ans: 2, exp: "$500,000 × 3% = $15,000。" },
+      // (三) 投资活动 37-50
+      { n: 37, g: 3, q: "A company signs a promissory note to borrow money for the construction of a new building. How should the borrowing obligation be classified?", opts: ["Buildings", "Land Improvements", "Notes Payable", "Shareholders' Equity"], ans: 2, exp: "签署本票形成的借款义务计入应付票据（Notes Payable）。" },
+      { n: 38, g: 3, q: "Jan. 1: Nova Co. acquired machinery by paying $800,000 cash immediately and signing a note payable of $500,000 due in 4 years. The discount rate is 8%. The present value of the note payable is closest to:", opts: ["$367,516", "$500,000", "$1,300,000", "$432,000"], ans: 0, exp: "PV = 500,000 ÷ (1.08)⁴ ≈ $367,515（最接近 A：$367,516）。" },
+      { n: 39, g: 3, q: "Dec. 31: Record the first year's interest expense related to the note payable in Question 38. The first year's interest expense is closest to:", opts: ["$29,401", "$40,000", "$64,000", "$104,000"], ans: 0, exp: "实际利率法首年利息费用 = $367,515 × 8% ≈ $29,401。" },
+      { n: 40, g: 3, q: "Which of the following expenditures should normally be included in the initial cost of equipment?", opts: ["Routine repairs after the equipment has been placed in service", "Regular annual maintenance", "Employee salaries unrelated to installation", "Purchase price and installation costs"], ans: 3, exp: "买价及安装费（purchase price and installation costs）资本化。" },
+      { n: 41, g: 3, q: "Under IFRS, development expenditures incurred after a project meets all applicable capitalization criteria should generally be:", opts: ["Recorded immediately as a financial loss", "Classified as land improvements", "Capitalized as an intangible asset", "Classified as accounts receivable"], ans: 2, exp: "满足 IAS 38 六项资本化条件后的开发支出确认为无形资产。" },
+      { n: 42, g: 3, q: "Interest incurred on money borrowed specifically to construct a qualifying building during the construction period should generally be:", opts: ["Recorded as revenue", "Deducted from shareholders' equity", "Capitalized as part of the building's cost, subject to the applicable accounting requirements", "Classified as inventory"], ans: 2, exp: "符合条件的建造期间专项借款利息应资本化计入建筑物成本。" },
+      { n: 43, g: 3, q: "A company purchases land and agrees to pay delinquent real estate taxes owed by the previous owner as part of the purchase. How should these taxes generally be classified?", opts: ["Administrative Expense", "Interest Expense", "Buildings", "Land"], ans: 3, exp: "买地时承担前业主欠缴的房产税计入土地成本（Land）。" },
+      { n: 44, g: 3, q: "A company purchases a patent from an independent inventor. How should the purchase cost generally be classified?", opts: ["Inventory", "Research Expense", "Accounts Payable", "Intangible Asset"], ans: 3, exp: "外购专利权确认为无形资产（Intangible Asset）。" },
+      { n: 45, g: 3, q: "A company purchases land containing an old building that it intends to demolish immediately to construct a new factory. How should the acquisition cost of the land and old building generally be classified?", opts: ["Entirely as Buildings", "Entirely as Land", "Entirely as Land Improvements", "Entirely as R&D Expense"], ans: 1, exp: "买地拟立即拆除旧房时，全部购置成本计入土地（Land）。" },
+      { n: 46, g: 3, q: "The cost of installing a fence around a company's property should generally be classified as:", opts: ["Land", "Buildings", "Land Improvements", "Intangible Assets"], ans: 2, exp: "围栏计入土地改良设施（Land Improvements），需计提折旧。" },
+      { n: 47, g: 3, q: "Which intangible asset is amortized over its useful life?", opts: ["Land", "Goodwill", "Trademark with indefinite life", "Patent"], ans: 3, exp: "专利权（Patent）使用寿命有限，需摊销；商誉与不确定寿命商标不摊销。" },
+      { n: 48, g: 3, q: "A company incurs costs in the early research stage while exploring possible alternatives for a new product. How should these costs generally be classified?", opts: ["Land Improvements", "Research and Development Expense", "Goodwill", "Accounts Receivable"], ans: 1, exp: "研究阶段支出发生时一律费用化（R&D Expense）。" },
+      { n: 49, g: 3, q: "Which cost should be capitalized as part of equipment cost?", opts: ["Employee training cost", "Installation cost", "Administrative salaries", "Advertising expense"], ans: 1, exp: "安装费（Installation cost）应资本化；其余三项费用化。" },
+      { n: 50, g: 3, q: "Which statement about internally generated goodwill is correct?", opts: ["It is not recognized as an asset in the financial statements", "It is always recorded as an intangible asset", "It must be recorded as inventory", "It is recognized as revenue when generated"], ans: 0, exp: "内部自创商誉不得确认为资产。" }
+    ];
+
+    const TP_TFS = [
+      { n: 1, q: "The money measurement principle requires accountants to record all business activities, including those that cannot be measured reliably in monetary terms.", ans: "F", exp: "错。只记录能够以货币可靠计量的业务活动。" },
+      { n: 2, q: "The going concern assumption means that a business is expected to continue operating for the foreseeable future.", ans: "T", exp: "对。持续经营假设的定义。" },
+      { n: 3, q: "Under the business entity principle, the owner's personal living expenses should normally be recorded as expenses of the business.", ans: "F", exp: "错。个人生活费用不得计入企业费用。" },
+      { n: 4, q: "Notes to financial statements provide additional information about accounting policies, financial statement items, and other relevant matters.", ans: "T", exp: "对。财务报表附注的作用。" },
+      { n: 5, q: "The statement of cash flows reports cash inflows and outflows from operating, investing, and financing activities.", ans: "T", exp: "对。现金流量表的三大现金流活动。" },
+      { n: 6, q: "In a T-account, a debit always decreases the balance of an account.", ans: "F", exp: "错。借方增加资产、费用与提款账户。" },
+      { n: 7, q: "Unearned revenue is normally recorded as a liability because the company has an obligation to provide goods or services in the future.", ans: "T", exp: "对。预收款项形成未来履约义务，列为负债。" },
+      { n: 8, q: "Under accrual accounting, revenue can be recognized only when cash has been received from customers.", ans: "F", exp: "错。收到现金才确认是收付实现制（cash basis）。" },
+      { n: 9, q: "Under FIFO, the oldest inventory costs are assigned to cost of goods sold first.", ans: "T", exp: "对。先进先出法定义。" },
+      { n: 10, q: "A post-dated check received from a customer is normally included in cash immediately, even though it cannot yet be presented for payment.", ans: "F", exp: "错。远期支票在到期日前列报为应收款项。" },
+      { n: 11, q: "Rent paid in advance for the next six months is initially recorded as a prepaid expense, assuming the payment relates entirely to future periods.", ans: "T", exp: "对。涉及未来期间的预付租金确认为预付费用（资产）。" },
+      { n: 12, q: "A trade discount is offered primarily to encourage customers to pay their invoices before the due date.", ans: "F", exp: "错。鼓励早付款的是现金折扣（cash discount）。" },
+      { n: 13, q: "When an insurance premium has been capitalized as part of building construction costs, a refund of the unused premium reduces the capitalized cost.", ans: "T", exp: "对。退回的未用施工保险费冲减已资本化成本。" },
+      { n: 14, q: "Proceeds from selling salvage materials obtained when demolishing an old building on newly purchased land generally reduce the cost assigned to land, when the demolition is undertaken to prepare the site for its intended use.", ans: "T", exp: "对。残料变卖收入冲减拆除成本，净成本计入土地。" },
+      { n: 15, q: "The cost of installing fences around business property is normally classified as part of the cost of the building.", ans: "F", exp: "错。围栏属于土地改良设施（Land Improvements）。" },
+      { n: 16, q: "Legal costs directly incurred to secure a purchased patent can generally be included in the cost of the patent.", ans: "T", exp: "对。直接相关法律费用可资本化计入专利成本。" },
+      { n: 17, q: "When a company purchases a franchise right that qualifies for recognition as an asset, the purchase cost is normally recognized as an intangible asset.", ans: "T", exp: "对。外购符合确认条件的特许经营权确认为无形资产。" },
+      { n: 18, q: "Internally generated goodwill should be recognized as an asset whenever a company becomes highly profitable.", ans: "F", exp: "错。内部自创商誉一律不得确认为资产。" },
+      { n: 19, q: "Under IFRS, all research and development expenditures must be expensed immediately, even when development costs meet the criteria for capitalization.", ans: "F", exp: "错。满足资本化条件的开发支出应当资本化。" },
+      { n: 20, q: "Employee training costs incurred in starting a new business operation are generally recognized as expenses rather than capitalized as intangible assets.", ans: "T", exp: "对。员工培训费用发生时计入当期费用。" }
+    ];
+
+    let tpWrongOnly = false;
+    let tpAllTransOpen = false;
+
+    function updateTpScore() {
+      if (!state.tpGraded) {
+        document.getElementById("tpScore").textContent = "客观题：— / 70";
+        return;
+      }
+      let ok = 0;
+      TP_MCQS.forEach(m => { if (state.tpMcqAns[m.n] === m.ans) ok++; });
+      TP_TFS.forEach(t => { if (state.tpTfAns[t.n] === t.ans) ok++; });
+      document.getElementById("tpScore").textContent = `客观题：${ok} / 70`;
+    }
+
+    function renderTeacher() {
+      // Translations
+      document.getElementById("tpTransContainer").innerHTML = TP_TRANS.map(t => `
+        <div class="q-item">
+          <div style="font-size:14px;line-height:1.7;margin-bottom:6px;"><strong>${t.n}.</strong> ${t.en}</div>
+          <textarea class="scratch" data-tpt="${t.n}" placeholder="在此试写中文译文（自动保存）..." style="min-height:62px;">${state.tpTransNote[t.n] || ""}</textarea>
+          <button class="btn btn-sm" data-tptbtn="${t.n}">${tpAllTransOpen ? "🙈 隐藏参考译文" : "👁 显示参考译文与术语"}</button>
+          <div class="q-exp ${tpAllTransOpen ? "show" : ""}" id="tp_t_${t.n}">
+            <div><strong>参考译文：</strong>${t.zh}</div>
+            <div style="margin-top:4px;font-size:12.5px;color:var(--primary);"><strong>核心术语：</strong>${t.terms}</div>
+          </div>
+        </div>
+      `).join("");
+      document.querySelectorAll("textarea[data-tpt]").forEach(el =>
+        el.addEventListener("input", () => { state.tpTransNote[el.dataset.tpt] = el.value; save(); })
+      );
+      document.querySelectorAll("button[data-tptbtn]").forEach(btn =>
+        btn.addEventListener("click", () => {
+          const box = document.getElementById("tp_t_" + btn.dataset.tptbtn);
+          const open = box.classList.toggle("show");
+          btn.textContent = open ? "🙈 隐藏参考译文" : "👁 显示参考译文与术语";
+        })
+      );
+
+      // MCQs grouped
+      const renderGroup = (g, containerId) => {
+        const list = TP_MCQS.filter(m => m.g === g && (!tpWrongOnly || !state.tpGraded || state.tpMcqAns[m.n] !== m.ans));
+        document.getElementById(containerId).innerHTML = list.length ? list.map(m => {
+          const picked = state.tpMcqAns[m.n];
+          const cls = state.tpGraded ? (picked === m.ans ? "correct" : "wrong") : "";
+          return `<div class="q-item ${cls}">
+            <div class="q-stem">${m.n}. ${m.q}</div>
+            <div class="q-opts">
+              ${m.opts.map((o, oi) => {
+                const letter = String.fromCharCode(65 + oi);
+                let oc = "";
+                if (state.tpGraded) {
+                  if (oi === m.ans) oc = "is-right";
+                  else if (oi === picked && picked !== m.ans) oc = "is-wrong";
+                }
+                return `<label class="opt-label ${oc}">
+                  <input type="radio" name="tpmcq_${m.n}" value="${oi}" ${picked === oi ? "checked" : ""} />
+                  <span><strong>${letter}.</strong> ${o}</span>
+                </label>`;
+              }).join("")}
+            </div>
+            <div class="q-exp ${state.tpGraded ? "show" : ""}"><strong>正确答案：${String.fromCharCode(65 + m.ans)}</strong> ｜ ${m.exp}</div>
+          </div>`;
+        }).join("") : `<div class="card" style="text-align:center;color:var(--success);font-size:13.5px;">本组无错题 🎉</div>`;
+      };
+      renderGroup(1, "tpMcq1Container");
+      renderGroup(2, "tpMcq2Container");
+      renderGroup(3, "tpMcq3Container");
+
+      document.querySelectorAll("#tab-teacher input[name^='tpmcq_']").forEach(r =>
+        r.addEventListener("change", () => {
+          const n = +r.name.split("_")[1];
+          state.tpMcqAns[n] = +r.value;
+          save();
+        })
+      );
+
+      // T/F
+      const tfList = TP_TFS.filter(t => !tpWrongOnly || !state.tpGraded || state.tpTfAns[t.n] !== t.ans);
+      document.getElementById("tpTfContainer").innerHTML = tfList.length ? tfList.map(t => {
+        const picked = state.tpTfAns[t.n];
+        const cls = state.tpGraded ? (picked === t.ans ? "correct" : "wrong") : "";
+        return `<div class="q-item ${cls}">
+          <div class="q-stem">${t.n}. ${t.q}</div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            ${["T", "F"].map(v => {
+              let oc = "";
+              if (state.tpGraded) {
+                if (v === t.ans) oc = "is-right";
+                else if (v === picked && picked !== t.ans) oc = "is-wrong";
+              }
+              return `<label class="opt-label ${oc}" style="min-width:125px;">
+                <input type="radio" name="tptf_${t.n}" value="${v}" ${picked === v ? "checked" : ""} />
+                <span><strong>${v === "T" ? "T · 正确" : "F · 错误"}</strong></span>
+              </label>`;
+            }).join("")}
+          </div>
+          <div class="q-exp ${state.tpGraded ? "show" : ""}"><strong>正确答案：${t.ans}</strong> ｜ ${t.exp}</div>
+        </div>`;
+      }).join("") : `<div class="card" style="text-align:center;color:var(--success);font-size:13.5px;">判断题全部答对 🎉</div>`;
+
+      document.querySelectorAll("#tab-teacher input[name^='tptf_']").forEach(r =>
+        r.addEventListener("change", () => {
+          const n = +r.name.split("_")[1];
+          state.tpTfAns[n] = r.value;
+          save();
+        })
+      );
+
+      updateTpScore();
+    }
+
+    document.querySelectorAll("#tpJumpPills .pill").forEach(p => {
+      p.addEventListener("click", () => {
+        document.querySelectorAll("#tpJumpPills .pill").forEach(x => x.classList.remove("active"));
+        p.classList.add("active");
+        const v = p.dataset.tpview;
+        document.getElementById("tpTransSection").style.display = (v === "all" || v === "trans") ? "" : "none";
+        document.getElementById("tpMcq1Section").style.display = (v === "all" || v === "mcq1") ? "" : "none";
+        document.getElementById("tpMcq2Section").style.display = (v === "all" || v === "mcq2") ? "" : "none";
+        document.getElementById("tpMcq3Section").style.display = (v === "all" || v === "mcq3") ? "" : "none";
+        document.getElementById("tpTfSection").style.display = (v === "all" || v === "tf") ? "" : "none";
+      });
+    });
+
+    document.getElementById("tpGradeBtn").addEventListener("click", () => {
+      state.tpGraded = true; save(); renderTeacher();
+    });
+    document.getElementById("tpWrongOnlyBtn").addEventListener("click", e => {
+      if (!state.tpGraded) { alert("请先点击「提交判分（70题）」后再筛选错题。"); return; }
+      tpWrongOnly = !tpWrongOnly;
+      e.target.classList.toggle("btn-primary", tpWrongOnly);
+      e.target.textContent = tpWrongOnly ? "显示全部题目" : "仅看错题";
+      renderTeacher();
+    });
+    document.getElementById("tpToggleTransBtn").addEventListener("click", e => {
+      tpAllTransOpen = !tpAllTransOpen;
+      e.target.textContent = tpAllTransOpen ? "收起全部译文" : "展开全部译文";
+      document.querySelectorAll("[id^='tp_t_']").forEach(box => box.classList.toggle("show", tpAllTransOpen));
+      document.querySelectorAll("button[data-tptbtn]").forEach(btn => btn.textContent = tpAllTransOpen ? "🙈 隐藏参考译文" : "👁 显示参考译文与术语");
+    });
+    document.getElementById("tpResetBtn").addEventListener("click", () => {
+      if (!confirm("确定清空老师练习题的全部作答吗？")) return;
+      state.tpMcqAns = {}; state.tpTfAns = {}; state.tpTransNote = {}; state.tpGraded = false;
+      tpWrongOnly = false;
+      document.getElementById("tpWrongOnlyBtn").classList.remove("btn-primary");
+      document.getElementById("tpWrongOnlyBtn").textContent = "仅看错题";
+      save(); renderTeacher();
+    });
+
+    renderTeacher();
+  </script>
+</body>
+</html>
